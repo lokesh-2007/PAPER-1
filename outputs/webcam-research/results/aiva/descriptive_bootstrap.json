@@ -1,0 +1,101 @@
+[
+  {
+    "method": "GREEN",
+    "policy": "unconditional",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 9.34112414691379,
+    "record_bootstrap_mae_97.5pct": 22.192330279784233,
+    "proxy_cluster_bootstrap_mae_2.5pct": 6.621772711134325,
+    "proxy_cluster_bootstrap_mae_97.5pct": 23.569051178963363,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "GREEN",
+    "policy": "spectral_0.35",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 6.974019666234761,
+    "record_bootstrap_mae_97.5pct": 19.07214819680457,
+    "proxy_cluster_bootstrap_mae_2.5pct": 6.52494665691816,
+    "proxy_cluster_bootstrap_mae_97.5pct": 19.79391160382102,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "GREEN",
+    "policy": "spatial_consensus_8bpm",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 5.831209105195443,
+    "record_bootstrap_mae_97.5pct": 20.805067872346275,
+    "proxy_cluster_bootstrap_mae_2.5pct": 5.225150310219542,
+    "proxy_cluster_bootstrap_mae_97.5pct": 21.909040322863824,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "POS",
+    "policy": "unconditional",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 3.443207180199077,
+    "record_bootstrap_mae_97.5pct": 8.349558201880333,
+    "proxy_cluster_bootstrap_mae_2.5pct": 3.485460509291885,
+    "proxy_cluster_bootstrap_mae_97.5pct": 8.181296252980136,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "POS",
+    "policy": "spectral_0.35",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 2.622673200095531,
+    "record_bootstrap_mae_97.5pct": 8.420260699704805,
+    "proxy_cluster_bootstrap_mae_2.5pct": 2.5154597490015194,
+    "proxy_cluster_bootstrap_mae_97.5pct": 8.792728076016207,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "POS",
+    "policy": "spatial_consensus_8bpm",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 1.9616157876055074,
+    "record_bootstrap_mae_97.5pct": 16.152311417771028,
+    "proxy_cluster_bootstrap_mae_2.5pct": 2.0320797927577154,
+    "proxy_cluster_bootstrap_mae_97.5pct": 16.471807846777907,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "CHROM",
+    "policy": "unconditional",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 3.861468400759759,
+    "record_bootstrap_mae_97.5pct": 8.75521206815124,
+    "proxy_cluster_bootstrap_mae_2.5pct": 3.8804463744837756,
+    "proxy_cluster_bootstrap_mae_97.5pct": 8.79265965981795,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "CHROM",
+    "policy": "spectral_0.35",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 2.4038724846446624,
+    "record_bootstrap_mae_97.5pct": 9.921826137711172,
+    "proxy_cluster_bootstrap_mae_2.5pct": 2.4368698332963685,
+    "proxy_cluster_bootstrap_mae_97.5pct": 9.883015058015113,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  },
+  {
+    "method": "CHROM",
+    "policy": "spatial_consensus_8bpm",
+    "records": 33,
+    "metadata_signature_groups": 23,
+    "record_bootstrap_mae_2.5pct": 1.6479453292190762,
+    "record_bootstrap_mae_97.5pct": 3.03884883369535,
+    "proxy_cluster_bootstrap_mae_2.5pct": 2.0113347369299075,
+    "proxy_cluster_bootstrap_mae_97.5pct": 2.515151807304525,
+    "limitation": "Descriptive fixed-estimate resampling. Birth-date/gender signature groups are not verified participant IDs."
+  }
+]

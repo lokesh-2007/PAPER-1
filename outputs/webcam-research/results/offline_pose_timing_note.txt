@@ -1,0 +1,1 @@
+Offline preprocessing timings include model initialization, ZIP decode, corruption and feature extraction, with repeated model state reset per recording/condition. Outage frame counts include placeholders. These are not live-camera latency or real-time deployment measurements.

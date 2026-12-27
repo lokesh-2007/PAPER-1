@@ -1,0 +1,71 @@
+{
+  "selection": "First four available dataset-2 subject IDs, fixed before evaluation",
+  "author_share": "https://drive.google.com/drive/folders/1q4vWuF2GJvKP5xyeX8dxaJ2fmq97-4ai",
+  "files": [],
+  "errors": [
+    {
+      "job": [
+        "subject1",
+        "vid.avi",
+        "1qBlkbaB8y3-KlWC_A61KsY42Wjo66ss4"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1qBlkbaB8y3-KlWC_A61KsY42Wjo66ss4\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject1",
+        "ground_truth.txt",
+        "1q7LX_8Ggfl43ZmsFXMrUkV2hNnKr-yTE"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1q7LX_8Ggfl43ZmsFXMrUkV2hNnKr-yTE\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject3",
+        "vid.avi",
+        "1tL5EX50qFD8n6VO0wX9x_iOrPKyVR2-W"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1tL5EX50qFD8n6VO0wX9x_iOrPKyVR2-W\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject3",
+        "ground_truth.txt",
+        "1tKRzecjw14TGFkizo4XvMEWXeefriiCH"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1tKRzecjw14TGFkizo4XvMEWXeefriiCH\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject4",
+        "vid.avi",
+        "1w00W_8bNiKKLvZ-p3n3iESLG_gr9AOoz"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1w00W_8bNiKKLvZ-p3n3iESLG_gr9AOoz\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject4",
+        "ground_truth.txt",
+        "1vvyDn_3hzw-AvgX69Ct3O2omH_D_erHj"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1vvyDn_3hzw-AvgX69Ct3O2omH_D_erHj\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject5",
+        "vid.avi",
+        "1yGaYtOAGYzI4UOIN-XArEl88eRjRarTc"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1yGaYtOAGYzI4UOIN-XArEl88eRjRarTc\n\nbut Gdown can't. Please check connections and permissions."
+    },
+    {
+      "job": [
+        "subject5",
+        "ground_truth.txt",
+        "1yD3ng0b2D5gFdFMfmhOphCjunXeuU4IB"
+      ],
+      "error": "Failed to retrieve file url:\n\n\tToo many users have viewed or downloaded this file recently. Please\n\ttry accessing the file again later. If the file you are trying to\n\taccess is particularly large or is shared with many people, it may\n\ttake up to 24 hours to be able to view or download the file. If you\n\tstill can't access a file after 24 hours, contact your domain\n\tadministrator.\n\nYou may still be able to access the file from the browser:\n\n\thttps://drive.google.com/uc?id=1yD3ng0b2D5gFdFMfmhOphCjunXeuU4IB\n\nbut Gdown can't. Please check connections and permissions."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+UR-derived study: academic noncommercial use under CC BY-NC-SA 4.0. AIVA record metadata says CC BY 4.0 but its archive README says CC BY-NC 4.0; this work follows noncommercial academic use. LGI example is author supplied for research demonstration; cite its repository. No raw face images or birth-date metadata are redistributed.

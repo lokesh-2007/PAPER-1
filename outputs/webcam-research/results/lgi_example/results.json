@@ -1,0 +1,89 @@
+{
+  "source": "https://github.com/partofthestars/PPGI-Toolbox",
+  "example_url": "https://www.dropbox.com/s/vv6ethy5az16wt4/example_data.mat?dl=1",
+  "source_sha256": "73d7d7db5e1cd1e98879d1dd52f4e36223880b5399b43c9ca4303cefc3c9a0fe",
+  "human_recordings": 1,
+  "frames_and_ppg_samples": 1996,
+  "supplied_fs_hz": 25.0,
+  "reference": "Dominant band frequency of corresponding finger-PPG segment, supplied same-index sample alignment",
+  "limitations": [
+    "Single public example; no population validation",
+    "No independent verification of original clock synchronization",
+    "Provided face crops, not full raw-video face-detection validation",
+    "Rate derived spectrally; no beat-level accuracy claim"
+  ],
+  "summary": [
+    {
+      "method": "GREEN",
+      "policy": "unconditional",
+      "windows": 3,
+      "accepted_windows": 3,
+      "mae_bpm": 14.216796874999384,
+      "rmse_bpm": 17.03999114096701
+    },
+    {
+      "method": "GREEN",
+      "policy": "spectral_0.35",
+      "windows": 3,
+      "accepted_windows": 1,
+      "mae_bpm": 1.0400390624999432,
+      "rmse_bpm": 1.0400390624999432
+    },
+    {
+      "method": "GREEN",
+      "policy": "spatial_consensus_8bpm",
+      "windows": 3,
+      "accepted_windows": 1,
+      "mae_bpm": 1.0400390624999432,
+      "rmse_bpm": 1.0400390624999432
+    },
+    {
+      "method": "POS",
+      "policy": "unconditional",
+      "windows": 3,
+      "accepted_windows": 3,
+      "mae_bpm": 8.323242187500128,
+      "rmse_bpm": 12.907232454974505
+    },
+    {
+      "method": "POS",
+      "policy": "spectral_0.35",
+      "windows": 3,
+      "accepted_windows": 2,
+      "mae_bpm": 1.3498535156256395,
+      "rmse_bpm": 1.384951085422324
+    },
+    {
+      "method": "POS",
+      "policy": "spatial_consensus_8bpm",
+      "windows": 3,
+      "accepted_windows": 1,
+      "mae_bpm": 1.0400390624999432,
+      "rmse_bpm": 1.0400390624999432
+    },
+    {
+      "method": "CHROM",
+      "policy": "unconditional",
+      "windows": 3,
+      "accepted_windows": 3,
+      "mae_bpm": 1.3232421874999811,
+      "rmse_bpm": 1.3477300209089877
+    },
+    {
+      "method": "CHROM",
+      "policy": "spectral_0.35",
+      "windows": 3,
+      "accepted_windows": 2,
+      "mae_bpm": 1.3498535156256395,
+      "rmse_bpm": 1.384951085422324
+    },
+    {
+      "method": "CHROM",
+      "policy": "spatial_consensus_8bpm",
+      "windows": 3,
+      "accepted_windows": 1,
+      "mae_bpm": 1.0400390624999432,
+      "rmse_bpm": 1.0400390624999432
+    }
+  ]
+}

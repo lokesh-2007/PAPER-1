@@ -1,0 +1,19 @@
+test_bad_timestamps (test_core.CoreChecks.test_bad_timestamps) ... ok
+test_flat_input_not_zero_pulse (test_core.CoreChecks.test_flat_input_not_zero_pulse) ... ok
+test_known_frequency (test_core.CoreChecks.test_known_frequency) ... ok
+test_large_gap_is_unavailable (test_core.CoreChecks.test_large_gap_is_unavailable) ... ok
+test_low_quality_is_not_no_event (test_core.CoreChecks.test_low_quality_is_not_no_event) ... ok
+test_low_rate_requires_explicit_configuration (test_core.CoreChecks.test_low_rate_requires_explicit_configuration) ... ok
+test_nonfinite_rejected (test_core.CoreChecks.test_nonfinite_rejected) ... ok
+test_nyquist_and_human_protocol_outage_rejected (test_core.CoreChecks.test_nyquist_and_human_protocol_outage_rejected) ... ok
+test_outage_does_not_resolve_incident (test_core.CoreChecks.test_outage_does_not_resolve_incident) ... ok
+test_short_window (test_core.CoreChecks.test_short_window) ... ok
+test_equal_coverage_and_error_can_hide_different_event_recall (test_event_rejection.EventMetricChecks.test_equal_coverage_and_error_can_hide_different_event_recall) ... ok
+test_circular_shift_invariance (test_exact_rejection.ExactRejectionChecks.test_circular_shift_invariance) ... ok
+test_known_probabilities_and_linear_edge_bias (test_exact_rejection.ExactRejectionChecks.test_known_probabilities_and_linear_edge_bias) ... ok
+test_no_evidence_and_rejection_extremes (test_exact_rejection.ExactRejectionChecks.test_no_evidence_and_rejection_extremes) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.156s
+
+OK

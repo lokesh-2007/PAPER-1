@@ -1,0 +1,36 @@
+{
+  "expanded": {
+    "prediction_rows": 5820,
+    "record_fold_assignment_verified": true,
+    "finite_predictions": true
+  },
+  "temporal": {
+    "prediction_rows": 7760,
+    "record_fold_assignment_verified": true,
+    "finite_predictions": true
+  },
+  "event_selector": {
+    "prediction_rows": 11640,
+    "outer_and_inner_record_separation_verified": true,
+    "thresholds_training_only": true
+  },
+  "human_pulse": {
+    "recordings": 33,
+    "record_errors_recomputed": true,
+    "reference_timing": "AIVA recording medians; LGI supplied sample correspondence"
+  },
+  "exact_rejection": {
+    "all_scattered_circular_coverage_and_expected_error_matches_verified": true,
+    "deadlines_s": [
+      1,
+      2,
+      5,
+      10
+    ]
+  },
+  "engineering_tests_run": 14,
+  "engineering_failures": 0,
+  "engineering_errors": 0,
+  "overlap_audit_matches_current_manuscript_body": true,
+  "subject_independence_verified": false
+}

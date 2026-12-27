@@ -1,0 +1,9 @@
+{
+  "recordings": 20,
+  "each_record_one_test_fold": true,
+  "train_test_record_overlap": false,
+  "fall_conditions": 4,
+  "pulse_cases": 4,
+  "pulse_synthetic_only": true,
+  "subject_independence_verified": false
+}

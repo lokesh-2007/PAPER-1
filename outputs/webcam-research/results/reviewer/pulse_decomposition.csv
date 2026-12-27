@@ -1,0 +1,7 @@
+method,policy,retained_records,apparent_full_to_filtered_change_bpm,within_retained_change_bpm,baseline_case_selection_contribution_bpm,interpretation
+GREEN,spectral_0.35,27,-2.8630321952670332,1.6610862509307598,-4.524118446197793,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal
+GREEN,spatial_consensus_8bpm,21,-2.860951175342553,2.7747058800172724,-5.635657055359825,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal
+POS,spectral_0.35,24,-0.6896183442863855,0.16725034047636367,-0.8568686847627491,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal
+POS,spatial_consensus_8bpm,15,0.9750746015981573,2.4462380833258957,-1.4711634817277384,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal
+CHROM,spectral_0.35,20,-0.6297640163831941,0.5251313266071271,-1.1548953429903213,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal
+CHROM,spatial_consensus_8bpm,7,-3.7786553339378854,-0.6682469535811455,-3.11040838035674,Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal

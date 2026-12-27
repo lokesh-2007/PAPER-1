@@ -1,0 +1,7 @@
+{
+  "recordings": 57,
+  "each_record_one_test_fold": true,
+  "train_test_record_overlap": false,
+  "subject_independence_verified": false,
+  "all_predictions_finite": true
+}

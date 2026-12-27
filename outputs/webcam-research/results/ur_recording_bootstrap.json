@@ -1,0 +1,58 @@
+[
+  {
+    "model": "mlp",
+    "condition": "clean",
+    "policy": "unconditional",
+    "f1_recording_bootstrap_2.5pct": 0.7316838649155722,
+    "f1_recording_bootstrap_97.5pct": 0.9318181818181818
+  },
+  {
+    "model": "mlp",
+    "condition": "clean",
+    "policy": "pose_quality_0.5",
+    "f1_recording_bootstrap_2.5pct": 0.7246068455134135,
+    "f1_recording_bootstrap_97.5pct": 0.9333333333333333
+  },
+  {
+    "model": "mlp",
+    "condition": "dim",
+    "policy": "unconditional",
+    "f1_recording_bootstrap_2.5pct": 0.7332432432432432,
+    "f1_recording_bootstrap_97.5pct": 0.9313029384084492
+  },
+  {
+    "model": "mlp",
+    "condition": "dim",
+    "policy": "pose_quality_0.5",
+    "f1_recording_bootstrap_2.5pct": 0.683528866934239,
+    "f1_recording_bootstrap_97.5pct": 0.9307016046432229
+  },
+  {
+    "model": "mlp",
+    "condition": "occluded",
+    "policy": "unconditional",
+    "f1_recording_bootstrap_2.5pct": 0.4269304327038011,
+    "f1_recording_bootstrap_97.5pct": 0.7709173387096774
+  },
+  {
+    "model": "mlp",
+    "condition": "occluded",
+    "policy": "pose_quality_0.5",
+    "f1_recording_bootstrap_2.5pct": 0.49411038489469866,
+    "f1_recording_bootstrap_97.5pct": 0.8292812662169174
+  },
+  {
+    "model": "mlp",
+    "condition": "outage",
+    "policy": "unconditional",
+    "f1_recording_bootstrap_2.5pct": 0.5541114457831325,
+    "f1_recording_bootstrap_97.5pct": 0.8494236551954559
+  },
+  {
+    "model": "mlp",
+    "condition": "outage",
+    "policy": "pose_quality_0.5",
+    "f1_recording_bootstrap_2.5pct": 0.375,
+    "f1_recording_bootstrap_97.5pct": 0.745775360485707
+  }
+]

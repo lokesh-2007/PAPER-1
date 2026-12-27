@@ -1,0 +1,31 @@
+{
+  "url": "https://facesyntheticspubwedata.z6.web.core.windows.net/neurips-2022/scamps_videos_example.tar.gz",
+  "synthetic": true,
+  "selection": "First four .mat entries in official example tar archive, selected before outcomes",
+  "files": [
+    {
+      "file": "P000009.mat",
+      "archive_member": "scamps_videos_example/P000009.mat",
+      "bytes": 100086186,
+      "sha256": "c97a1b50047df6ec7e7aa646514b99040396634a903c820a5dc3cdab4fe11d22"
+    },
+    {
+      "file": "P000010.mat",
+      "archive_member": "scamps_videos_example/P000010.mat",
+      "bytes": 163777070,
+      "sha256": "847d0942cf21e4cf00e40ab121298becdaa2a34813361f8ef7644e054f0284df"
+    },
+    {
+      "file": "P000008.mat",
+      "archive_member": "scamps_videos_example/P000008.mat",
+      "bytes": 151729765,
+      "sha256": "f564249af83319fb00ab2f00c27c4a5efde65766bcb6496139e6c21eefed1887"
+    },
+    {
+      "file": "P000001.mat",
+      "archive_member": "scamps_videos_example/P000001.mat",
+      "bytes": 149101264,
+      "sha256": "66134a63723035ae5da6abc53785abe64c87295473e9d7e20d3752d2088a52ae"
+    }
+  ]
+}

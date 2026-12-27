@@ -1,0 +1,67 @@
+{
+  "rejection_consistency": {
+    "comparisons": 192,
+    "positive": 146,
+    "negative": 0,
+    "equal": 46,
+    "interpretation": "Correlated fixed-cohort settings, not independent replications or significance tests",
+    "illustrative_12_setting_min_gap": 0.6734848484848506,
+    "illustrative_12_setting_max_gap": 1.3087662337662351
+  },
+  "pulse_error_decomposition": [
+    {
+      "method": "GREEN",
+      "policy": "spectral_0.35",
+      "retained_records": 27,
+      "apparent_full_to_filtered_change_bpm": -2.8630321952670332,
+      "within_retained_change_bpm": 1.6610862509307598,
+      "baseline_case_selection_contribution_bpm": -4.524118446197793,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    },
+    {
+      "method": "GREEN",
+      "policy": "spatial_consensus_8bpm",
+      "retained_records": 21,
+      "apparent_full_to_filtered_change_bpm": -2.860951175342553,
+      "within_retained_change_bpm": 2.7747058800172724,
+      "baseline_case_selection_contribution_bpm": -5.635657055359825,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    },
+    {
+      "method": "POS",
+      "policy": "spectral_0.35",
+      "retained_records": 24,
+      "apparent_full_to_filtered_change_bpm": -0.6896183442863855,
+      "within_retained_change_bpm": 0.16725034047636367,
+      "baseline_case_selection_contribution_bpm": -0.8568686847627491,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    },
+    {
+      "method": "POS",
+      "policy": "spatial_consensus_8bpm",
+      "retained_records": 15,
+      "apparent_full_to_filtered_change_bpm": 0.9750746015981573,
+      "within_retained_change_bpm": 2.4462380833258957,
+      "baseline_case_selection_contribution_bpm": -1.4711634817277384,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    },
+    {
+      "method": "CHROM",
+      "policy": "spectral_0.35",
+      "retained_records": 20,
+      "apparent_full_to_filtered_change_bpm": -0.6297640163831941,
+      "within_retained_change_bpm": 0.5251313266071271,
+      "baseline_case_selection_contribution_bpm": -1.1548953429903213,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    },
+    {
+      "method": "CHROM",
+      "policy": "spatial_consensus_8bpm",
+      "retained_records": 7,
+      "apparent_full_to_filtered_change_bpm": -3.7786553339378854,
+      "within_retained_change_bpm": -0.6682469535811455,
+      "baseline_case_selection_contribution_bpm": -3.11040838035674,
+      "interpretation": "Algebraic descriptive decomposition; time support differs; spatial policy also changes aggregation; not causal"
+    }
+  ]
+}

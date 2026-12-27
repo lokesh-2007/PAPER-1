@@ -1,0 +1,138 @@
+{
+  "synthetic_only": true,
+  "case_count": 4,
+  "sample_rate": 30.0,
+  "selection": "First four .mat entries in official example tar archive, selected before outcomes",
+  "reference": "Median beat interval from provided d_ppg; not reference sensor data",
+  "face_region": "Fixed rectangle within provided Xsub face crop; no oracle skin segmentation",
+  "thresholds": "Fixed before outcomes; no model trained, no test-set tuning",
+  "limitations": [
+    "Four synthetic identities/cases only",
+    "No human pulse validation",
+    "Reference-derived rate rather than clinical device rate",
+    "Cannot assess deployed full-room camera face tracking",
+    "Noise condition is artificial additive RGB-trace noise, not a new human recording"
+  ],
+  "summary": [
+    {
+      "method": "GREEN",
+      "condition": "clean",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 1.270334928229687,
+      "rmse_bpm": 1.5050670850484356
+    },
+    {
+      "method": "GREEN",
+      "condition": "clean",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 1.270334928229687,
+      "rmse_bpm": 1.5050670850484356
+    },
+    {
+      "method": "GREEN",
+      "condition": "colour_noise",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 45.42447026657531,
+      "rmse_bpm": 49.90134167422854
+    },
+    {
+      "method": "GREEN",
+      "condition": "colour_noise",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    },
+    {
+      "method": "GREEN",
+      "condition": "outage",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    },
+    {
+      "method": "GREEN",
+      "condition": "outage",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    },
+    {
+      "method": "POS",
+      "condition": "clean",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 1.270334928229687,
+      "rmse_bpm": 1.5050670850484356
+    },
+    {
+      "method": "POS",
+      "condition": "clean",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 1.270334928229687,
+      "rmse_bpm": 1.5050670850484356
+    },
+    {
+      "method": "POS",
+      "condition": "colour_noise",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 4,
+      "coverage": 1.0,
+      "mae_bpm": 45.42447026657531,
+      "rmse_bpm": 49.90134167422854
+    },
+    {
+      "method": "POS",
+      "condition": "colour_noise",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    },
+    {
+      "method": "POS",
+      "condition": "outage",
+      "policy": "unconditional",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    },
+    {
+      "method": "POS",
+      "condition": "outage",
+      "policy": "spectral_quality_0.35",
+      "cases": 4,
+      "accepted": 0,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null
+    }
+  ]
+}

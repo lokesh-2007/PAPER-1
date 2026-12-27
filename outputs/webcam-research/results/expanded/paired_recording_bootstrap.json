@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "clean",
+    "resamples": 1000,
+    "unit": "recording, not subject",
+    "paired_gate_minus_ungated_f1_2.5pct": 0.0,
+    "paired_gate_minus_ungated_f1_97.5pct": 0.0,
+    "unconditional_f1_2.5pct": 0.8,
+    "unconditional_f1_97.5pct": 0.9140488110137671
+  },
+  {
+    "condition": "dim",
+    "resamples": 1000,
+    "unit": "recording, not subject",
+    "paired_gate_minus_ungated_f1_2.5pct": -0.020814721276622837,
+    "paired_gate_minus_ungated_f1_97.5pct": 0.0,
+    "unconditional_f1_2.5pct": 0.7080693000209366,
+    "unconditional_f1_97.5pct": 0.8768648838845884
+  },
+  {
+    "condition": "occluded",
+    "resamples": 1000,
+    "unit": "recording, not subject",
+    "paired_gate_minus_ungated_f1_2.5pct": -0.022630942302799273,
+    "paired_gate_minus_ungated_f1_97.5pct": 0.0723058672794631,
+    "unconditional_f1_2.5pct": 0.49664198102291135,
+    "unconditional_f1_97.5pct": 0.7391370223978919
+  },
+  {
+    "condition": "outage",
+    "resamples": 1000,
+    "unit": "recording, not subject",
+    "paired_gate_minus_ungated_f1_2.5pct": -0.08717693910057091,
+    "paired_gate_minus_ungated_f1_97.5pct": -0.01991163646484021,
+    "unconditional_f1_2.5pct": 0.5516634288489558,
+    "unconditional_f1_97.5pct": 0.7878862516793551
+  }
+]

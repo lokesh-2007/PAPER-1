@@ -1,0 +1,346 @@
+{
+  "files": [
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-01-data.csv",
+      "file": "adl-01-data.csv",
+      "bytes": 1358,
+      "sha256": "218bedf426ee8434a05999f1c0f8b718f493a14ccc95dda429278b471b211dc9"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-02-data.csv",
+      "file": "adl-02-data.csv",
+      "bytes": 1658,
+      "sha256": "057b27faf6545d5545caa8298db1d005093bb8b81a89d82d5ac6ddda68ca3f05"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-03-data.csv",
+      "file": "adl-03-data.csv",
+      "bytes": 1658,
+      "sha256": "057b27faf6545d5545caa8298db1d005093bb8b81a89d82d5ac6ddda68ca3f05"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-04-data.csv",
+      "file": "adl-04-data.csv",
+      "bytes": 1356,
+      "sha256": "fe553a5f3952bd03564b9024c426744e6ffbf007d8e682ee682e14f77be800f5"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-05-data.csv",
+      "file": "adl-05-data.csv",
+      "bytes": 1656,
+      "sha256": "7676888f9cfc727df84926b30d7b1516eb8f63b552d769a19f566c53f8c33118"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-06-data.csv",
+      "file": "adl-06-data.csv",
+      "bytes": 2156,
+      "sha256": "837016427a5df0cc8bb8a142f38e5fff16b3ef10e3ab93334bb7004418715d15"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-07-data.csv",
+      "file": "adl-07-data.csv",
+      "bytes": 1656,
+      "sha256": "227129df429696a19ca307ab7522c2bc122c3cee1a7160acda4fe6b5e548a3f7"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-08-data.csv",
+      "file": "adl-08-data.csv",
+      "bytes": 1656,
+      "sha256": "bf844f014431343f057061959c4203553878ba142168aedfda800b4bea0507d3"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-09-data.csv",
+      "file": "adl-09-data.csv",
+      "bytes": 1356,
+      "sha256": "8843576726417192edf92dbb83fbd2aaae414406f53cd2ee63a0a71311d6df6e"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-10-data.csv",
+      "file": "adl-10-data.csv",
+      "bytes": 2856,
+      "sha256": "2a4ed4b0e3984f8a8638b09090ee22a9582d9e30440c9cfe3ad9fdf9b37aa77c"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-11-data.csv",
+      "file": "adl-11-data.csv",
+      "bytes": 2856,
+      "sha256": "90da6bd50420a4381de322dbef6bb8b534dca9b02011fa3befd818f149ff7c5e"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-12-data.csv",
+      "file": "adl-12-data.csv",
+      "bytes": 2358,
+      "sha256": "dcae531149271263b1c79c2baf4213811375ed31ac8a6df00bd19390465819b4"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-13-data.csv",
+      "file": "adl-13-data.csv",
+      "bytes": 2506,
+      "sha256": "87d1df68ee51666046bc6a334dd77c16cb2a99873806378d623d2520dd968141"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-14-data.csv",
+      "file": "adl-14-data.csv",
+      "bytes": 2206,
+      "sha256": "77655782f02cabcf3ddf4efd4684a57bda33490124722a74f0444c602dc3cad9"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-15-data.csv",
+      "file": "adl-15-data.csv",
+      "bytes": 2608,
+      "sha256": "f3561aab27b341fc1c64b63218b78795bb71d256fe7b0bdb90b848176d5bff79"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-16-data.csv",
+      "file": "adl-16-data.csv",
+      "bytes": 2256,
+      "sha256": "a3defd7de27cf0f93933307415ae8e8c33c980b0da9aa46c2700b86ee0a06ccf"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-17-data.csv",
+      "file": "adl-17-data.csv",
+      "bytes": 2156,
+      "sha256": "088c0f8da52a827c7fe384c64d8c4457f4bb2633928660b269b2af41bc6fc54a"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-18-data.csv",
+      "file": "adl-18-data.csv",
+      "bytes": 2506,
+      "sha256": "52cf6e516f7632bed7b2e50412bcb1eb832b8a7c241015a8f5d3ce38405a32f2"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-19-data.csv",
+      "file": "adl-19-data.csv",
+      "bytes": 2358,
+      "sha256": "01d79ebe00d2d0d8ccf0cb4016414144ec0ee562d7cfe9a40a4eac82059693ea"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-20-data.csv",
+      "file": "adl-20-data.csv",
+      "bytes": 2555,
+      "sha256": "47f24e73a3bf49f338a09d2ae129c2ace88b10fd41f4d0abbaa0b852dbd5ab4c"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-34-data.csv",
+      "file": "adl-34-data.csv",
+      "bytes": 1768,
+      "sha256": "2c966b6dbd5453fe090f0c6e98c784650f0f1700df99a2601e717e39643323e8"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-35-data.csv",
+      "file": "adl-35-data.csv",
+      "bytes": 2658,
+      "sha256": "5fdae56fcd7a65805a2c3b20d97e80d2f82defce1961bc49e356e74a5b0ea1fd"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-36-data.csv",
+      "file": "adl-36-data.csv",
+      "bytes": 3301,
+      "sha256": "1163d382591f44e054b2b3e15e8e7be1ca5aec69af87beaa8a0948631d9ea8be"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-37-data.csv",
+      "file": "adl-37-data.csv",
+      "bytes": 3191,
+      "sha256": "9b8f6b3507c2d71c2436a7d8e97a2c5161fdb72fdf6f0823c943fb3928c4cc14"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-38-data.csv",
+      "file": "adl-38-data.csv",
+      "bytes": 3356,
+      "sha256": "3bc5a8e8fd8f028c5a7528c9f4fb7721346feb2a2b86a610368005ee7900438e"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-39-data.csv",
+      "file": "adl-39-data.csv",
+      "bytes": 2558,
+      "sha256": "35296d6862e987e6e78f253990f4059b653bcf54d2447b707178a85323bbca28"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-40-data.csv",
+      "file": "adl-40-data.csv",
+      "bytes": 3191,
+      "sha256": "9b8f6b3507c2d71c2436a7d8e97a2c5161fdb72fdf6f0823c943fb3928c4cc14"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-01-data.csv",
+      "file": "fall-01-data.csv",
+      "bytes": 2466,
+      "sha256": "60e156223725e401155b4fd25a672c498ed5b4e17897337c6971d90041818bcc"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-02-data.csv",
+      "file": "fall-02-data.csv",
+      "bytes": 1631,
+      "sha256": "a254fe2a53402149db758c9048a971eaa5149772fda9992bcb835f4edcb069fa"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-03-data.csv",
+      "file": "fall-03-data.csv",
+      "bytes": 3348,
+      "sha256": "ae908cb5bd084a65126570a1a4d276218dc8751f30c51cafc4ad2ebf87369d22"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-04-data.csv",
+      "file": "fall-04-data.csv",
+      "bytes": 1412,
+      "sha256": "bc37f51337f9aa68777c96b873517565fc1245393d42ce735e37db5083abbebb"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-05-data.csv",
+      "file": "fall-05-data.csv",
+      "bytes": 2321,
+      "sha256": "447f004b51e3b84f803f52e9eac5eb30064ef4008dc49472ba3592b44f28c130"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-06-data.csv",
+      "file": "fall-06-data.csv",
+      "bytes": 1474,
+      "sha256": "95f4dd835d4a1a0782ece31561d8ec00cd9ed1b210eb914afd74e77b9e7b9b7c"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-07-data.csv",
+      "file": "fall-07-data.csv",
+      "bytes": 2405,
+      "sha256": "16e7f1be2d930825692debaddeefd24a15422c9893f97e816b4f084d2d65cfb8"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-08-data.csv",
+      "file": "fall-08-data.csv",
+      "bytes": 1340,
+      "sha256": "3db51d84c891f9735c8a54f59670b4ab5a2159c88f4a7d4288cbded1d3c20b1f"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-09-data.csv",
+      "file": "fall-09-data.csv",
+      "bytes": 2841,
+      "sha256": "f1fe53aff9a48cec8d7c1430172a6d17722fdd504ffefe15ecaef9907f2154d5"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-10-data.csv",
+      "file": "fall-10-data.csv",
+      "bytes": 1968,
+      "sha256": "ce4a60015380fb7eded07a61b2e18a246f66ca9e4a54e045566068ea4c65c994"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-11-data.csv",
+      "file": "fall-11-data.csv",
+      "bytes": 1965,
+      "sha256": "36158666e08331e16a0a22fc6b58e45f439d685d0fadef636ab46d9fd9fc8a32"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-12-data.csv",
+      "file": "fall-12-data.csv",
+      "bytes": 1634,
+      "sha256": "23ad7baccc94f4c00b6383db0bff091e9d10d5cbc7bc7cd01d77a91fd7f1d8d8"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-13-data.csv",
+      "file": "fall-13-data.csv",
+      "bytes": 1261,
+      "sha256": "b3dc2037c17f42dd85a7ea75c0db3ca58c1d7bc75f57d30d8f92526c8894fa4f"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-14-data.csv",
+      "file": "fall-14-data.csv",
+      "bytes": 889,
+      "sha256": "8c7b84acff8d3073aaa0248a120c43d02b7748955776280f0ea0f80c8c16abb6"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-15-data.csv",
+      "file": "fall-15-data.csv",
+      "bytes": 1050,
+      "sha256": "e84b6049f5e4a9580a9e014b528e7ba119b4c96a12bb12510c1d5a02135562de"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-16-data.csv",
+      "file": "fall-16-data.csv",
+      "bytes": 796,
+      "sha256": "6ce8d00a456fb9a1856321dc3a8d8ea4a3463b387b7271f529218efd98e982e3"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-17-data.csv",
+      "file": "fall-17-data.csv",
+      "bytes": 1421,
+      "sha256": "f767d0491c14878b8540f4dbfc69e1fa9248bfaab210eba572008ad50a8a7c08"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-18-data.csv",
+      "file": "fall-18-data.csv",
+      "bytes": 940,
+      "sha256": "688427ac2685e0c5cc0c3ca32678cfc84d1fd2e0d3d3e78f2972cba5193aea71"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-19-data.csv",
+      "file": "fall-19-data.csv",
+      "bytes": 1472,
+      "sha256": "ea98aacc5fcaea6ab2865a159d1626c3d2fb5c4850bc42dcc162865cff467b3b"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-20-data.csv",
+      "file": "fall-20-data.csv",
+      "bytes": 1636,
+      "sha256": "151a0a3a18005d1a365543f1423bd7696585c9eb8abe4b290205cfde4dd0439c"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-21-data.csv",
+      "file": "fall-21-data.csv",
+      "bytes": 813,
+      "sha256": "7c475c7de5d81a6cab7ec9b336d1ed62db88fa3e7061b0eb078559aec4e7d08c"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-22-data.csv",
+      "file": "fall-22-data.csv",
+      "bytes": 801,
+      "sha256": "283924903a332c2673449966596283dbbd35d48a1aaf9f5276147f8fa58b3af9"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-23-data.csv",
+      "file": "fall-23-data.csv",
+      "bytes": 1105,
+      "sha256": "808d0f0c31b9041a9570c860696b81ba4b15610efda6196f5237014d142a41af"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-24-data.csv",
+      "file": "fall-24-data.csv",
+      "bytes": 867,
+      "sha256": "6b75fe6215054377a6f9d132dcb02f604348b6efbbd295c071870444a3d11f82"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-25-data.csv",
+      "file": "fall-25-data.csv",
+      "bytes": 1262,
+      "sha256": "4e3c02224ff348d78fedf66d71842903473cb3d03fccfb35479622b2d088ea70"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-26-data.csv",
+      "file": "fall-26-data.csv",
+      "bytes": 890,
+      "sha256": "b0d51c9199775713100f229455c3a2ffd1fb3d991d577977c16f2702aa9ae189"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-27-data.csv",
+      "file": "fall-27-data.csv",
+      "bytes": 1378,
+      "sha256": "2bea53175c64125263f26473de92ddebf31c83beeee2318d591dfadc5ce8a510"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-28-data.csv",
+      "file": "fall-28-data.csv",
+      "bytes": 965,
+      "sha256": "b2e99a9e8edba35d17234da0d86f0836c3859923a6e30501232041e22b306576"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-29-data.csv",
+      "file": "fall-29-data.csv",
+      "bytes": 1484,
+      "sha256": "34473a519a3f78343a3a5ceba4ab90793220f5ecc7b573a6a8c41d31c5977c65"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-30-data.csv",
+      "file": "fall-30-data.csv",
+      "bytes": 1030,
+      "sha256": "c66b2dfa4ecf3e2006c4bb096d75d61a75b4ece2f7898736a2cd37aa67a92fa7"
+    }
+  ]
+}

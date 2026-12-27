@@ -1,0 +1,461 @@
+{
+  "dataset": "UR camera-0 RGB all official recordings",
+  "selection": "All 30 falls and 40 ADLs, expansion fixed before evaluating expanded outcomes",
+  "license": "CC BY-NC-SA 4.0; academic non-commercial",
+  "subject_ids": "Not verified; recording-grouped only",
+  "files": [
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-02-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-02-cam0-rgb.zip",
+      "bytes": 41132305,
+      "sha256": "8918e078c85f821ae897b8041ae789bdec7ba2f264a3e83b4fb22cf9443180e7",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-01-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-01-cam0-rgb.zip",
+      "bytes": 57727213,
+      "sha256": "e5ff96108d322d7fe5ba6871a4c50d9c26c59e74abea03d2b69b6be56521736f",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-04-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-04-cam0-rgb.zip",
+      "bytes": 35816205,
+      "sha256": "032be8d9424e99d58a16067d2e6363c2aa3904753b485aca3daecf7541d59e52",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-03-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-03-cam0-rgb.zip",
+      "bytes": 81909306,
+      "sha256": "aab255558971c870f3f7d9b0fd85c681100f1b90d94640535ea0919915b1ef3b",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-06-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-06-cam0-rgb.zip",
+      "bytes": 36365521,
+      "sha256": "0b082bed28949dc3c3812c4c3c0ca8a75cb478ba02484800da6cb699499b2401",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-05-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-05-cam0-rgb.zip",
+      "bytes": 54362110,
+      "sha256": "a9c993a0407db55d322a156acd3e6c31f0e8be3a59db4a55514bb2278aba1d3f",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-08-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-08-cam0-rgb.zip",
+      "bytes": 32691280,
+      "sha256": "4479198381d35c94328bcdc8e081bf9486014f5b97d67b2cf635d45f38648c75",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-07-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-07-cam0-rgb.zip",
+      "bytes": 57027541,
+      "sha256": "74f129e3f257ccfb4808427c2e1fa410128f1157056c0aa10eea7b72b20dbf19",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-09-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-09-cam0-rgb.zip",
+      "bytes": 66996419,
+      "sha256": "3d337ea8133405e599ecce60fa1987d126a2d1f6dfeaab314093393c39b50191",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-10-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-10-cam0-rgb.zip",
+      "bytes": 46886498,
+      "sha256": "408269821012ad8c170f8d607425274645db47667d3402af6ee9763fded6f9d1",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-12-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-12-cam0-rgb.zip",
+      "bytes": 39466238,
+      "sha256": "fc318004ab9e481b7f355e9ebd6276a3a29ac8fcb8b3238e6c6fe95992ff3ff3",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-11-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-11-cam0-rgb.zip",
+      "bytes": 48103377,
+      "sha256": "78ff79cda3b4f2309057d5d325f18488b70ab7d5687bec558e69090e4dbf0206",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-13-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-13-cam0-rgb.zip",
+      "bytes": 27841427,
+      "sha256": "9f38142de693ac790c19f8eab858903f750e46262b7b628c978834f167fa4159",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-14-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-14-cam0-rgb.zip",
+      "bytes": 20072436,
+      "sha256": "051379c8624c0f512708ebb9ee6e55fcc206a111c9b2f3d331a890c78d7882f8",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-16-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-16-cam0-rgb.zip",
+      "bytes": 17555050,
+      "sha256": "a1865da71d060a6e242aed5f08bcc304f79994962ff3ea171735c4be47bf40f8",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-15-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-15-cam0-rgb.zip",
+      "bytes": 22803077,
+      "sha256": "8222938c2a77d64bec042d7fe77149828a20b2f1bc30e2fb3a1affcdcb5e1e8a",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-17-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-17-cam0-rgb.zip",
+      "bytes": 30396668,
+      "sha256": "126f585c98536565b0d60391f2579a15ae17b532eff4218b0564140d72428b7c",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-18-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-18-cam0-rgb.zip",
+      "bytes": 20605241,
+      "sha256": "9992a74560144cddd8fc4b7f73fe72da0ab47927567c1e59bd2418ca77ac9692",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-19-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-19-cam0-rgb.zip",
+      "bytes": 31279713,
+      "sha256": "787b5ec0c22015b89b4fc2c1e4e3cf12ecfb22a7c605fd9b5474a3cfa931c213",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-20-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-20-cam0-rgb.zip",
+      "bytes": 34742419,
+      "sha256": "4c4e545e83e5856862f1b402847c90d035c5467ec266836df327802000cf6f69",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-21-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-21-cam0-rgb.zip",
+      "bytes": 17270428,
+      "sha256": "808056251a2aedcb9f074860014272ecd2eaad4991b2f44a1e7debfe309d2c18",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-22-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-22-cam0-rgb.zip",
+      "bytes": 17585566,
+      "sha256": "4f53012985a4b6464cd92555e9b8d63419dd456b2f84121a5e21bff157ccc821",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-23-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-23-cam0-rgb.zip",
+      "bytes": 23478838,
+      "sha256": "e0d01cc8c59881ff84a026c8df40d4466111ea8b569fbf4fc68117b34b6adaa3",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-24-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-24-cam0-rgb.zip",
+      "bytes": 18774884,
+      "sha256": "57ed77c1eb1e640294427409bb4948b472fcbfa04da96a9e7190b78580e84b1b",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-25-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-25-cam0-rgb.zip",
+      "bytes": 27135269,
+      "sha256": "98584325eb034b2f2eddaf613a5a43b086ca727e592939b6b67d38a5eef2301f",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-27-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-27-cam0-rgb.zip",
+      "bytes": 29897084,
+      "sha256": "89905763c218a857819aa357163de21390ab9c072de360ff8aed6248acd69dc2",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-26-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-26-cam0-rgb.zip",
+      "bytes": 19643733,
+      "sha256": "38a42798cd4b9209e93a34c57b55262acbd906e1350932575748862cb45b640c",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-28-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-28-cam0-rgb.zip",
+      "bytes": 21532405,
+      "sha256": "ba96b58180ff004d43277916983d6253036f9390d3bed0ac3439bf8cd5b81ac3",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-01-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-01-cam0-rgb.zip",
+      "bytes": 69079050,
+      "sha256": "a3d51bbc71cfd06899f541f46277699d72503465f02397f91b705cf36aa2c627",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-02-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-02-cam0-rgb.zip",
+      "bytes": 83484438,
+      "sha256": "e66e837f4d685a02243798eaac7d4bd75fb1c2bf4a57cb18df8c1e4b8366550e",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-03-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-03-cam0-rgb.zip",
+      "bytes": 84403484,
+      "sha256": "d1fb6a98ea0121c58a05563035b5f25d21774c4a755a0f5b78b86867ee098b00",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-04-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-04-cam0-rgb.zip",
+      "bytes": 70682158,
+      "sha256": "97cd221912e39f441430982107418827af6444b750f4dc1fe5bce0cc750746ab",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-05-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-05-cam0-rgb.zip",
+      "bytes": 85323466,
+      "sha256": "28111ad5c6a77e6fcfd73d10f7e76d0d00e67ce6fdbd52c36ccf79bd0f9e3498",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-06-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-06-cam0-rgb.zip",
+      "bytes": 108297241,
+      "sha256": "84492033a67d72995fc5691d19c096ce5fd106d536f52b11699b84635802199a",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-07-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-07-cam0-rgb.zip",
+      "bytes": 84441767,
+      "sha256": "714e14a2b549e01c2532baef7884f6c9cb0e24d552c6fafb0e53185ee9514c97",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-08-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-08-cam0-rgb.zip",
+      "bytes": 83846505,
+      "sha256": "9a3557ece96aeef5d3e0dadebc8f714cf7952f700284d0420b883a4648edb28a",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-09-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-09-cam0-rgb.zip",
+      "bytes": 69576812,
+      "sha256": "40b98b0ab3e087ce2d62d83c1d6fe77942e948dc05b3808efb6b0036b84881f6",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-10-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-10-cam0-rgb.zip",
+      "bytes": 140291681,
+      "sha256": "1c757013a6d9295929b1364851b602b82f647d10a1acfc8803f2e4c5f189a870",
+      "cached": true
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-29-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-29-cam0-rgb.zip",
+      "bytes": 31869410,
+      "sha256": "db19b8ffc9c6f4eb27321541e03f9c5e45873e4c1c97439858bbf913cb5647e6",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/fall-30-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\fall-30-cam0-rgb.zip",
+      "bytes": 22913512,
+      "sha256": "4fe34cc53a39879860475f035c02126abf9784f8b3fc2619f519fa5da3dd67ed",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-11-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-11-cam0-rgb.zip",
+      "bytes": 139229602,
+      "sha256": "8a3cb77820da7f484818757f34c4059d81e03221fa0c2766fc8beed5d30a4c8d",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-12-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-12-cam0-rgb.zip",
+      "bytes": 109464466,
+      "sha256": "128fcafa0b790fce375c0c7033ef821bf92430835112e5cafab1a40acc675ba6",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-14-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-14-cam0-rgb.zip",
+      "bytes": 102116351,
+      "sha256": "630eae9b950a01449b22a0abdd4340294e79a50eaff2eb4e8592d2c95694dac5",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-13-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-13-cam0-rgb.zip",
+      "bytes": 114909965,
+      "sha256": "4c9c8fb1202ea6e6626a3173a323009a4d5fd8bfd97e4708dd83d5f974275f1a",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-15-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-15-cam0-rgb.zip",
+      "bytes": 120674585,
+      "sha256": "5f3a2fdec57a941d22cb521acd6ad0f6e1db4725ba306071da2fb991dbfb7abb",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-16-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-16-cam0-rgb.zip",
+      "bytes": 103856010,
+      "sha256": "736d90dfb6d0524c783a6ab5eeebb263ff88d178ab099d561929186f3c6f4b42",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-17-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-17-cam0-rgb.zip",
+      "bytes": 99920096,
+      "sha256": "3ae4939489289fefe9b842f2cf7d4d1399d6c988cdaad5525bac99515d2c50f3",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-18-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-18-cam0-rgb.zip",
+      "bytes": 115804938,
+      "sha256": "b59cb920ea0cf9ca8f00b62a3834f46f33bf556407600aab6a9f0ddff7d97521",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-19-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-19-cam0-rgb.zip",
+      "bytes": 109705155,
+      "sha256": "af547090cf02a805b516125a442eae33014fbf4b3caa0a0e6cbbe191c8b0d296",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-20-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-20-cam0-rgb.zip",
+      "bytes": 118340203,
+      "sha256": "f5ec4b2db820aa47c526ef93b0b827a4fa5e85794e2ac2e092c3678347f49839",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-34-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-34-cam0-rgb.zip",
+      "bytes": 59584992,
+      "sha256": "97118a6b7257c1c36323ed6895c7cb4c6c9544dd2e0a2e042d25d0341847cc8e",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-35-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-35-cam0-rgb.zip",
+      "bytes": 86132227,
+      "sha256": "d83688e4daa9307dd9faf56cfeef291bbbb973f0a88099dc82cc4b11400efa10",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-36-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-36-cam0-rgb.zip",
+      "bytes": 105331453,
+      "sha256": "441e83862ab20f5ffdc1d450f296b94efb5454026495695284e98fada5064e63",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-38-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-38-cam0-rgb.zip",
+      "bytes": 103169018,
+      "sha256": "8ae96e406a7b74b9a68b065a378709cc139b714eccc46c03b118c6892dc58268",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-39-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-39-cam0-rgb.zip",
+      "bytes": 81419886,
+      "sha256": "e6bee6fd9415a7728984ca02436c43c28e0fc61463270fa4ecbf2c1d5c91fb45",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-37-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-37-cam0-rgb.zip",
+      "bytes": 108338063,
+      "sha256": "75960ffb9e7183c2acf01a7454dffc04e3715cf3dc7ce55b3d16e9f4be09f7c3",
+      "cached": false
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-40-cam0-rgb.zip",
+      "file": "work\\public-data\\ur\\adl-40-cam0-rgb.zip",
+      "bytes": 99691415,
+      "sha256": "c79caee337c723ab7d57fdf388a97c88e369c8273b2af44b1a575a5646eb6072",
+      "cached": false
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-23-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-21-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-22-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-24-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-25-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-27-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-28-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-26-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-29-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-32-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-33-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-31-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://fenix.ur.edu.pl/~mkepski/ds/data/adl-30-cam0-rgb.zip",
+      "error": "The read operation timed out"
+    }
+  ]
+}

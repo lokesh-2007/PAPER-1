@@ -1,0 +1,998 @@
+{
+  "source": "https://zenodo.org/api/records/14764535/files/aiva-dataset.zip/content",
+  "record_doi": "10.5281/zenodo.14764535",
+  "licence_note": "Zenodo CC BY 4.0; archive README CC BY-NC 4.0; restricted to noncommercial academic use",
+  "files": [
+    {
+      "name": "aiva-dataset/1699970568-female-relax-21_9/1699970568-female-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 381,
+      "offset": 14553,
+      "crc32": 4151818281,
+      "file": "1699970568-female-relax-hr.json",
+      "sha256": "b3b90671e4d3aedeafed624022ba9592b84cc49ad72bc24088e13ac6a0f7ba85",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699970568-female-relax-21_9/1699970568-session.json",
+      "bytes": 296,
+      "compressed": 198,
+      "offset": 15893,
+      "crc32": 1488233081,
+      "file": "1699970568-session.json",
+      "sha256": "abee5068612aefd5361356b6c84ddf0d9ac6fcb9050571eda559ea0c17d538b2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699962912-male-relax-22_1/1699962912-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 371,
+      "offset": 209724501,
+      "crc32": 2932999555,
+      "file": "1699962912-male-relax-hr.json",
+      "sha256": "27337310399be297aac5ac9ad7e516ea53b196668b47163aa332966557d8f27e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699970568-female-relax-21_9/1699970568-female-relax-rgb.mp4",
+      "bytes": 102976256,
+      "compressed": 102996087,
+      "offset": 16498,
+      "crc32": 2283696227,
+      "file": "1699970568-female-relax-rgb.mp4",
+      "sha256": "568a6720512677e3252727979c48bd86a1a254ed7fed246e7657e4871f5a6a1e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699962912-male-relax-22_1/1699962912-session.json",
+      "bytes": 294,
+      "compressed": 200,
+      "offset": 447938969,
+      "crc32": 3587780504,
+      "file": "1699962912-session.json",
+      "sha256": "7d3a03dc4af30b3b4dc5e70d854ccd6c8c14d5f3809a911dad08573be3481c88",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699962912-male-relax-22_1/1699962912-male-relax-rgb.mp4",
+      "bytes": 117653362,
+      "compressed": 117676164,
+      "offset": 330262390,
+      "crc32": 2258474530,
+      "file": "1699962912-male-relax-rgb.mp4",
+      "sha256": "d44f6b699e4bc49f43742741f72e1558633534986cf15ed90f93a0e99f10112b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139354-male-relax-22_3/1686139354-session.json",
+      "bytes": 308,
+      "compressed": 200,
+      "offset": 505536460,
+      "crc32": 175414137,
+      "file": "1686139354-session.json",
+      "sha256": "8d6b72516fef70482c3dbdbab93fd008df9174f7148565a6f11463a4bfd826e3",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139354-male-relax-22_3/1686139354-male-relax-hr.json",
+      "bytes": 3782,
+      "compressed": 236,
+      "offset": 630911934,
+      "crc32": 910997928,
+      "file": "1686139354-male-relax-hr.json",
+      "sha256": "73961eef3a42e02bcf4cf6853656717288c113d2a9b6761dbd81eca25d280a54",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139354-male-relax-22_3/1686139354-male-relax-rgb.mp4",
+      "bytes": 57592214,
+      "compressed": 57596473,
+      "offset": 447939572,
+      "crc32": 978065313,
+      "file": "1686139354-male-relax-rgb.mp4",
+      "sha256": "84ff4c1f207fbf87da10868b2cb840390d712587626308f9d678276bd1c5c92b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686577779-male-relax-24_0/1686577779-male-relax-hr.json",
+      "bytes": 3782,
+      "compressed": 270,
+      "offset": 711321982,
+      "crc32": 1755137010,
+      "file": "1686577779-male-relax-hr.json",
+      "sha256": "7125276b7bc1d4aeb77a67db786c118933ab40713de40928bf484a8cc71a73b6",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686577779-male-relax-24_0/1686577779-session.json",
+      "bytes": 308,
+      "compressed": 201,
+      "offset": 836535957,
+      "crc32": 1190050365,
+      "file": "1686577779-session.json",
+      "sha256": "2e788dc7d2551d8622a6d6f05983aa913bf13aee867feea01ef590fae0e4e6d0",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686577779-male-relax-24_0/1686577779-male-relax-rgb.mp4",
+      "bytes": 80397109,
+      "compressed": 80408461,
+      "offset": 630913106,
+      "crc32": 3739975852,
+      "file": "1686577779-male-relax-rgb.mp4",
+      "sha256": "37621b5b0346113560eebfe4a31a6ef93116ee0fe1cad7da14ef9de18e88e7db",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682068122-male-active-20_4/1682068122-male-active-hr.json",
+      "bytes": 3971,
+      "compressed": 280,
+      "offset": 1110397795,
+      "crc32": 3749739507,
+      "file": "1682068122-male-active-hr.json",
+      "sha256": "41cd86901350139b29f08383426d49652206390c62bb0ba0dcc32efff5e328b2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682068122-male-active-20_4/1682068122-session.json",
+      "bytes": 309,
+      "compressed": 196,
+      "offset": 1110398494,
+      "crc32": 725909730,
+      "file": "1682068122-session.json",
+      "sha256": "ce124fea67634d473d4cd9010f7d6d99e092a6fd66f20b71cbedf33a98dd2e52",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682068122-male-active-20_4/1682068122-male-active-rgb.mp4",
+      "bytes": 130508984,
+      "compressed": 130533482,
+      "offset": 836536561,
+      "crc32": 2096481524,
+      "file": "1682068122-male-active-rgb.mp4",
+      "sha256": "fcc7ca2593b611cc513f37f735df76f3afb9ad187f7fd137ca9563043ccc100c",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969550-male-relax-21_9/1699969550-male-relax-hr.json",
+      "bytes": 3975,
+      "compressed": 358,
+      "offset": 1343796879,
+      "crc32": 3090689431,
+      "file": "1699969550-male-relax-hr.json",
+      "sha256": "bf221d5c8f865dac3536ce975fe0d8308c842608806e24d00fb9f4014f95852e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969550-male-relax-21_9/1699969550-session.json",
+      "bytes": 294,
+      "compressed": 198,
+      "offset": 1343798178,
+      "crc32": 1984849714,
+      "file": "1699969550-session.json",
+      "sha256": "95f1bab9b308a021910f46cc2ba8a10de71c8c397929a98c010bd0926c009810",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686916052-male-active-23_7/1686916052-male-active-hr.json",
+      "bytes": 3802,
+      "compressed": 259,
+      "offset": 1343799302,
+      "crc32": 2768306097,
+      "file": "1686916052-male-active-hr.json",
+      "sha256": "08387fe0638c56649254aa42ce315cf213c0a043dbb36d2dc84b7af2d3d11e37",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686916052-male-active-23_7/1686916052-session.json",
+      "bytes": 309,
+      "compressed": 204,
+      "offset": 1498640152,
+      "crc32": 3789435716,
+      "file": "1686916052-session.json",
+      "sha256": "f781573b9b5271ad883685e8a26912d1463e5cb18e8d709002240b862f3c13a7",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969550-male-relax-21_9/1699969550-male-relax-rgb.mp4",
+      "bytes": 114893611,
+      "compressed": 114916113,
+      "offset": 1110399620,
+      "crc32": 808941005,
+      "file": "1699969550-male-relax-rgb.mp4",
+      "sha256": "dcdbe9b64dbb691032b684cd3eff1dcc32beada662da13ccf004755a847a4bbb",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686916052-male-active-23_7/1686916052-male-active-rgb.mp4",
+      "bytes": 127909907,
+      "compressed": 127940776,
+      "offset": 1498640761,
+      "crc32": 939379302,
+      "file": "1686916052-male-active-rgb.mp4",
+      "sha256": "c7c45fcd44aec2b3bb61a9ce011895df8a3edaca2137f9127ad80a55dc343b2b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699967782-male-relax-21_9/1699967782-male-relax-rgb.mp4",
+      "bytes": 109713540,
+      "compressed": 109734866,
+      "offset": 1626581954,
+      "crc32": 832748267,
+      "file": "1699967782-male-relax-rgb.mp4",
+      "sha256": "61a1027809376c79452aca0b0b8bd5d5c49d54b806967e34c3176e5beb4eff86",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699967782-male-relax-21_9/1699967782-session.json",
+      "bytes": 294,
+      "compressed": 196,
+      "offset": 1736317235,
+      "crc32": 334467978,
+      "file": "1699967782-session.json",
+      "sha256": "2d32f1ea38d7e0d24bcabb7de14e33ccce564be57ba52c4f73eabaee7965ccf2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699967782-male-relax-21_9/1699967782-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 357,
+      "offset": 1736317834,
+      "crc32": 2280372402,
+      "file": "1699967782-male-relax-hr.json",
+      "sha256": "666a6dded122cc87263256284c5683d386a5acbd4d6d215e416cd6346ec3ded5",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699970271-male-relax-21_9/1699970271-session.json",
+      "bytes": 294,
+      "compressed": 193,
+      "offset": 1847434723,
+      "crc32": 2687072746,
+      "file": "1699970271-session.json",
+      "sha256": "69495936e9d8405d7d14ac6840e557cc594504b95c5f359c16908265ce3ac7b2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699970271-male-relax-21_9/1699970271-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 362,
+      "offset": 1847433417,
+      "crc32": 870322536,
+      "file": "1699970271-male-relax-hr.json",
+      "sha256": "a346611a86ce60248ca0aa28f297d8f2510e6fa5515e94bfe62fc69a515dbd6a",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961849-female-active-21_9/1699961849-female-active-hr.json",
+      "bytes": 3971,
+      "compressed": 388,
+      "offset": 2065787534,
+      "crc32": 800620512,
+      "file": "1699961849-female-active-hr.json",
+      "sha256": "67604f6e817fbf3b64871fb5796af10e036faa7c8f0efdeb2c7f83cdb70b3426",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961849-female-active-21_9/1699961849-session.json",
+      "bytes": 297,
+      "compressed": 201,
+      "offset": 2198061030,
+      "crc32": 3879766457,
+      "file": "1699961849-session.json",
+      "sha256": "87819d07c6e4f4c6f0b66e4550f1e1480e5a37d4df364bf9ca353ad0992a9a80",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699970271-male-relax-21_9/1699970271-male-relax-rgb.mp4",
+      "bytes": 108165402,
+      "compressed": 108186006,
+      "offset": 1847435319,
+      "crc32": 109563019,
+      "file": "1699970271-male-relax-rgb.mp4",
+      "sha256": "e6e0e12ade69444840a6f5cb9087b7b84bb0a4a2f16fe9335f8a737f204058da",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961849-female-active-21_9/1699961849-female-active-rgb.mp4",
+      "bytes": 128721757,
+      "compressed": 128749333,
+      "offset": 2198061640,
+      "crc32": 1710123593,
+      "file": "1699961849-female-active-rgb.mp4",
+      "sha256": "c3e6df3559a15df3d56fc3c4efe396264ead211bae4492b37b72f9ba3cbcfd36",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686053077-male-relax-22_8/1686053077-session.json",
+      "bytes": 292,
+      "compressed": 195,
+      "offset": 2595176490,
+      "crc32": 334377824,
+      "file": "1686053077-session.json",
+      "sha256": "cfb1242e1ccf79b1c6748827a4dcd62223aa424ccb6fb80485e625b083c427d6",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686053077-male-relax-22_8/1686053077-male-relax-hr.json",
+      "bytes": 3785,
+      "compressed": 279,
+      "offset": 2595177606,
+      "crc32": 2204656117,
+      "file": "1686053077-male-relax-hr.json",
+      "sha256": "31c277c2c376d71311ac75d0d55e08f7c7af8c4a350093cfc61380da873f73fa",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961614-male-active-21_8/1699961614-male-active-hr.json",
+      "bytes": 3992,
+      "compressed": 408,
+      "offset": 2595178835,
+      "crc32": 2608677759,
+      "file": "1699961614-male-active-hr.json",
+      "sha256": "6cc11e91106f2f07f03a5d9b3a068c5f217b4d4414abf86612c05a58e89c9c70",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961614-male-active-21_8/1699961614-session.json",
+      "bytes": 294,
+      "compressed": 193,
+      "offset": 2595179662,
+      "crc32": 4019417353,
+      "file": "1699961614-session.json",
+      "sha256": "33085cd44af62aac51f234a38d6a085164215e6f1cbdf5f3f56a68de593be1a2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686053077-male-relax-22_8/1686053077-male-relax-rgb.mp4",
+      "bytes": 132572906,
+      "compressed": 132598753,
+      "offset": 2326811400,
+      "crc32": 3520930939,
+      "file": "1686053077-male-relax-rgb.mp4",
+      "sha256": "bfd1b3c49d0d7dcacf039429c17732724a55e0e0543cdf93127c23c0842deccc",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686138495-male-relax-22_2/1686138495-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 285,
+      "offset": 2879786910,
+      "crc32": 2998671637,
+      "file": "1686138495-male-relax-hr.json",
+      "sha256": "1c439c374e07cbf06adb503d7a2c5858a365f7e6baa5364dbc1f54942a6af06c",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686138495-male-relax-22_2/1686138495-session.json",
+      "bytes": 308,
+      "compressed": 201,
+      "offset": 3021687389,
+      "crc32": 766619138,
+      "file": "1686138495-session.json",
+      "sha256": "b70674de4f8f2b145ba758b0c107c6155ab3c5810cc4af317826a5a8cd5a3eb3",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699961614-male-active-21_8/1699961614-male-active-rgb.mp4",
+      "bytes": 140122938,
+      "compressed": 140150205,
+      "offset": 2595180260,
+      "crc32": 2844091865,
+      "file": "1699961614-male-active-rgb.mp4",
+      "sha256": "527bbe97251cda6eebe960291a795e87de5d4e035caabc2808db83a5c9ff7aed",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686138495-male-relax-22_2/1686138495-male-relax-rgb.mp4",
+      "bytes": 100947738,
+      "compressed": 100963521,
+      "offset": 3021687993,
+      "crc32": 2057988636,
+      "file": "1686138495-male-relax-rgb.mp4",
+      "sha256": "7967551d351ba0d79a89e9b3bea1e5ed184affaf553001620f84e30f22287185",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686578640-male-relax-24_0/1686578640-session.json",
+      "bytes": 308,
+      "compressed": 197,
+      "offset": 3201439170,
+      "crc32": 531344323,
+      "file": "1686578640-session.json",
+      "sha256": "1302a2592cdcecbdb48b431fe9c1d7d85966da92a4b48d436106564112ec69e4",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686578640-male-relax-24_0/1686578640-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 254,
+      "offset": 3201440291,
+      "crc32": 4267516392,
+      "file": "1686578640-male-relax-hr.json",
+      "sha256": "3878efc4d36c308839088efd2136c2677a28d2017433d104a77b1672153bc810",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968924-male-relax-21_9/1699968924-session.json",
+      "bytes": 293,
+      "compressed": 194,
+      "offset": 3327321876,
+      "crc32": 4151459602,
+      "file": "1699968924-session.json",
+      "sha256": "8aa24415ec93098a6625f350dfd6f8a20b8397af03c648bab268fa1812701183",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968924-male-relax-21_9/1699968924-male-relax-hr.json",
+      "bytes": 3784,
+      "compressed": 374,
+      "offset": 3327322473,
+      "crc32": 540727236,
+      "file": "1699968924-male-relax-hr.json",
+      "sha256": "df1a8b1d99d2ff64a31b487e363a521ee7fdf6c12a22493676aa90eb68c354e1",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686578640-male-relax-24_0/1686578640-male-relax-rgb.mp4",
+      "bytes": 78776087,
+      "compressed": 78786826,
+      "offset": 3122651929,
+      "crc32": 3372806848,
+      "file": "1686578640-male-relax-rgb.mp4",
+      "sha256": "088f383bf1765249ea898ac46575167d6dd20ad8e7dfbeed92187c902768d1f2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1702467229-male-active-21_7/1702467229-male-active-rgb.mp4",
+      "bytes": 80476107,
+      "compressed": 80492713,
+      "offset": 3542040114,
+      "crc32": 2688105953,
+      "file": "1702467229-male-active-rgb.mp4",
+      "sha256": "4a174158174c497bf73d6351303aae9f7c1241ebb2193a7f2d9a5ae7cc37777b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1702467229-male-active-21_7/1702467229-session.json",
+      "bytes": 294,
+      "compressed": 192,
+      "offset": 3622533246,
+      "crc32": 4034027890,
+      "file": "1702467229-session.json",
+      "sha256": "3f6fe00c2623b92e7b7aa55d71447fb91db720190f95cc0ccbc990b859a14093",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1702467229-male-active-21_7/1702467229-male-active-hr.json",
+      "bytes": 3971,
+      "compressed": 379,
+      "offset": 3762812463,
+      "crc32": 37528209,
+      "file": "1702467229-male-active-hr.json",
+      "sha256": "1f4ad1888c743ebb632ce1f74d99b1ea35291c9e0b2631479679de7b56af3dad",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969905-male-relax-21_9/1699969905-male-relax-hr.json",
+      "bytes": 3988,
+      "compressed": 375,
+      "offset": 3762813793,
+      "crc32": 1962338833,
+      "file": "1699969905-male-relax-hr.json",
+      "sha256": "f0152eb55181518e4832570681d858cc34fd23e433ea15e294445a4482a686c9",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969905-male-relax-21_9/1699969905-session.json",
+      "bytes": 294,
+      "compressed": 196,
+      "offset": 3762815111,
+      "crc32": 993587857,
+      "file": "1699969905-session.json",
+      "sha256": "45d7c0706bf20a3e13f64dd392946fb46a7403dd767e15a5a45d832683b5b839",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968924-male-relax-21_9/1699968924-male-relax-rgb.mp4",
+      "bytes": 106217775,
+      "compressed": 106243927,
+      "offset": 3435795772,
+      "crc32": 2208680260,
+      "file": "1699968924-male-relax-rgb.mp4",
+      "sha256": "aaabdb9c2f19f0103a6ccbbd62a958813964eea119c34ddd814d743c34b596af",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683786084-male-relax-22_2/1683786084-male-relax-hr.json",
+      "bytes": 3404,
+      "compressed": 245,
+      "offset": 3940937914,
+      "crc32": 3375958158,
+      "file": "1683786084-male-relax-hr.json",
+      "sha256": "f684ede9527d8bfa6f8bb5842fd6ba0ab2af0a3b62a5f197d4f736459262b7df",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683786084-male-relax-22_2/1683786084-session.json",
+      "bytes": 308,
+      "compressed": 199,
+      "offset": 3940939095,
+      "crc32": 1542654302,
+      "file": "1683786084-session.json",
+      "sha256": "2878fc89ce549a8c4811dd2f16fbdc94cb74a12462be9db5ae0de7d65e79f37d",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699969905-male-relax-21_9/1699969905-male-relax-rgb.mp4",
+      "bytes": 67166866,
+      "compressed": 67175627,
+      "offset": 3873761872,
+      "crc32": 2681609270,
+      "file": "1699969905-male-relax-rgb.mp4",
+      "sha256": "cd0c5895ee2573891320a95d1b0b676a3b90c58fb5c14913a993613fd10b0970",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683731669-male-relax-24_8/1683731669-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 259,
+      "offset": 4244575970,
+      "crc32": 2983296814,
+      "file": "1683731669-male-relax-hr.json",
+      "sha256": "bd8cc616df5c8522abb86777ac30893bddbc35ca9414ad71649c11f7ba1cae51",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683731669-male-relax-24_8/1683731669-session.json",
+      "bytes": 294,
+      "compressed": 197,
+      "offset": 4244577163,
+      "crc32": 4036583267,
+      "file": "1683731669-session.json",
+      "sha256": "d505d42a50547d5e6a748129c8ee86a9506fa1d454c4b8e16fd6e193a8f0a73c",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683786084-male-relax-22_2/1683786084-male-relax-rgb.mp4",
+      "bytes": 148877307,
+      "compressed": 148906261,
+      "offset": 3940939697,
+      "crc32": 2708514704,
+      "file": "1683786084-male-relax-rgb.mp4",
+      "sha256": "c0d18b22de644bad4a87f78a4548b537131a22dac6dcb4fc5038a0fb125a2050",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025377-male-relax-22_1/1711025377-session.json",
+      "bytes": 294,
+      "compressed": 195,
+      "offset": 4487124990,
+      "crc32": 3821400786,
+      "file": "1711025377-session.json",
+      "sha256": "d19653c912bb11ce04f8eb8f74edbf4886eb651fa3fbece1c0d32bc7ab74144f",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025377-male-relax-22_1/1711025377-male-relax-hr.json",
+      "bytes": 3782,
+      "compressed": 346,
+      "offset": 4487125588,
+      "crc32": 1435825817,
+      "file": "1711025377-male-relax-hr.json",
+      "sha256": "0e1f2061def0708bf7c429463c5ffda20244cdf540df7703cfa03f8f341f6720",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1683731669-male-relax-24_8/1683731669-male-relax-rgb.mp4",
+      "bytes": 119585302,
+      "compressed": 119614541,
+      "offset": 4244577763,
+      "crc32": 1776190257,
+      "file": "1683731669-male-relax-rgb.mp4",
+      "sha256": "bc6eef19dafd86c098482153c27559d1e508b8baf65368ab48bf973775987fc6",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025377-male-relax-22_1/1711025377-male-relax-rgb.mp4",
+      "bytes": 63815036,
+      "compressed": 63821573,
+      "offset": 4487126879,
+      "crc32": 416419200,
+      "file": "1711025377-male-relax-rgb.mp4",
+      "sha256": "341dfce3ebeb1a7ea1c8e53d34b46d2c79b50944568238a6a362c3cdd0b1c02d",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025930-male-relax-22_3/1711025930-session.json",
+      "bytes": 294,
+      "compressed": 196,
+      "offset": 4688023874,
+      "crc32": 299574175,
+      "file": "1711025930-session.json",
+      "sha256": "7ec6b00a727056f66585e07b1ee23c6a5f83762d790b8808f97b114a9c60deaf",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025930-male-relax-22_3/1711025930-male-relax-hr.json",
+      "bytes": 3782,
+      "compressed": 362,
+      "offset": 4688024473,
+      "crc32": 2548658127,
+      "file": "1711025930-male-relax-hr.json",
+      "sha256": "d07462f043e99b77053bc5ab9c85bf2a2ccdb4557dfe56cbfa363d8658da6971",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139612-male-relax-22_3/1686139612-session.json",
+      "bytes": 308,
+      "compressed": 197,
+      "offset": 4688025778,
+      "crc32": 3691431696,
+      "file": "1686139612-session.json",
+      "sha256": "5b30eb0f63fced757361f3f247c17cf936a68290ad6ba3ba565c8aab4bea47d3",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025930-male-relax-22_3/1711025930-male-relax-rgb.mp4",
+      "bytes": 137047773,
+      "compressed": 137074592,
+      "offset": 4550948867,
+      "crc32": 1909123932,
+      "file": "1711025930-male-relax-rgb.mp4",
+      "sha256": "0780c9afba7c9e9f1efab49b8b8f5a4796a9ca25f0f57d9082c533400ae303ef",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139612-male-relax-22_3/1686139612-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 260,
+      "offset": 4988527876,
+      "crc32": 2419315718,
+      "file": "1686139612-male-relax-hr.json",
+      "sha256": "e3741d7e18aea815e1e58e04a84b80d21c86bc300bfeb1fd4f56647f87923046",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711027505-male-relax-22_2/1711027505-male-relax-hr.json",
+      "bytes": 3982,
+      "compressed": 372,
+      "offset": 4988529076,
+      "crc32": 4200663101,
+      "file": "1711027505-male-relax-hr.json",
+      "sha256": "93c2c345f18eb2c9f8977596183f729aed0217ceec2f7eb7aa2e451a9ed2c484",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711027505-male-relax-22_2/1711027505-session.json",
+      "bytes": 294,
+      "compressed": 191,
+      "offset": 4988529863,
+      "crc32": 3474631235,
+      "file": "1711027505-session.json",
+      "sha256": "703680eb41e70fe04c9bcc54bbef5df205cfccb44e5d226e1cf462cc58bfc717",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686139612-male-relax-22_3/1686139612-male-relax-rgb.mp4",
+      "bytes": 149242031,
+      "compressed": 149271108,
+      "offset": 4688026378,
+      "crc32": 2399382704,
+      "file": "1686139612-male-relax-rgb.mp4",
+      "sha256": "555847730cc5cc6c7a93f8a200e0eca96fa80fa742f6b81705060e0c24eba1e4",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711027505-male-relax-22_2/1711027505-male-relax-rgb.mp4",
+      "bytes": 130733397,
+      "compressed": 130757431,
+      "offset": 4988530457,
+      "crc32": 3761378573,
+      "file": "1711027505-male-relax-rgb.mp4",
+      "sha256": "68c224c6fa55fc9eb347141fb84fed8a4fb78b712787f953d64b01c187d834f0",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686722058-male-relax-21_1/1686722058-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 265,
+      "offset": 5255819688,
+      "crc32": 3253843831,
+      "file": "1686722058-male-relax-hr.json",
+      "sha256": "4301f158e5ef32071ec47698d43de18fe9607d4d9e1aa84aa1afd23c2ac1dcf1",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686722058-male-relax-21_1/1686722058-session.json",
+      "bytes": 292,
+      "compressed": 196,
+      "offset": 5396448791,
+      "crc32": 943231655,
+      "file": "1686722058-session.json",
+      "sha256": "d1f1212092df386a40a6be186d17e47203f9d10bcf3e0802ab78ab4ed3901351",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686569182-male-relax-23_6/1686569182-session.json",
+      "bytes": 308,
+      "compressed": 203,
+      "offset": 5396449388,
+      "crc32": 716505437,
+      "file": "1686569182-session.json",
+      "sha256": "c150ae75c7b2f7763df4c8a1fe98696262eeff14eed03a0ba331acf0575a861e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686569182-male-relax-23_6/1686569182-male-relax-hr.json",
+      "bytes": 3782,
+      "compressed": 268,
+      "offset": 5396450515,
+      "crc32": 3073662590,
+      "file": "1686569182-male-relax-hr.json",
+      "sha256": "91008fa3628c8327fcfe372a0f455257e71e7a20e215a2ec773bfd6d9be5bae6",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686722058-male-relax-21_1/1686722058-male-relax-rgb.mp4",
+      "bytes": 136496812,
+      "compressed": 136530970,
+      "offset": 5119288303,
+      "crc32": 1159176891,
+      "file": "1686722058-male-relax-rgb.mp4",
+      "sha256": "b2624901be674a820a2bdaca4189e340351998dcd969c7f8f9539ec9a2ee1279",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968283-male-relax-21_9/1699968283-session.json",
+      "bytes": 293,
+      "compressed": 199,
+      "offset": 5661768859,
+      "crc32": 619712716,
+      "file": "1699968283-session.json",
+      "sha256": "9a923426b5b28c9619218fb341675f3e82a1cd3903df2281f39878a6df75842e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686569182-male-relax-23_6/1686569182-male-relax-rgb.mp4",
+      "bytes": 118792685,
+      "compressed": 118813020,
+      "offset": 5542955424,
+      "crc32": 250735615,
+      "file": "1686569182-male-relax-rgb.mp4",
+      "sha256": "c16f8132bf62638e6e1d65aa76c6d06007a5a0da06b47b6405e534a59969793b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968283-male-relax-21_9/1699968283-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 377,
+      "offset": 5779635104,
+      "crc32": 2424391111,
+      "file": "1699968283-male-relax-hr.json",
+      "sha256": "173263e903603457326b849f54e73cb482c4f25c472e4dba729d002f50edf94e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711024745-male-relax-22_1/1711024745-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 385,
+      "offset": 5901874963,
+      "crc32": 2365175008,
+      "file": "1711024745-male-relax-hr.json",
+      "sha256": "db768298100dc04bcf9343b3ec8e7ca4acfcaa58727885bfc481f1766b0b02db",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968283-male-relax-21_9/1699968283-male-relax-rgb.mp4",
+      "bytes": 117842093,
+      "compressed": 117864708,
+      "offset": 5661769461,
+      "crc32": 2584647242,
+      "file": "1699968283-male-relax-rgb.mp4",
+      "sha256": "ce54afe8a5fe879940f43bc867d3af78e370f44628c14dd55a943e1128130186",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711024745-male-relax-22_1/1711024745-session.json",
+      "bytes": 294,
+      "compressed": 191,
+      "offset": 6020212194,
+      "crc32": 2474083996,
+      "file": "1711024745-session.json",
+      "sha256": "055a3d848082a2afb192d697afe442ff8fc2e12d3fdbe96032826358b4f975ed",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025668-male-active-22_2/1711025668-session.json",
+      "bytes": 295,
+      "compressed": 193,
+      "offset": 6020212788,
+      "crc32": 841862685,
+      "file": "1711025668-session.json",
+      "sha256": "7c181c7d6232a546bc90a09d7d24210d8c6d5a7f474831975f0d56588e5c1e2f",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025668-male-active-22_2/1711025668-male-active-hr.json",
+      "bytes": 3992,
+      "compressed": 410,
+      "offset": 6020213919,
+      "crc32": 834759306,
+      "file": "1711025668-male-active-hr.json",
+      "sha256": "f96fd48c1be42928b2e3a68020e5de7afe47e5ea4e5593329be36f0ad7fde053",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711024745-male-relax-22_1/1711024745-male-relax-rgb.mp4",
+      "bytes": 118312981,
+      "compressed": 118335490,
+      "offset": 5901876289,
+      "crc32": 2181015686,
+      "file": "1711024745-male-relax-rgb.mp4",
+      "sha256": "52f00abb906ad3c26b70c87545eb736c0c63cbc0c3e0c3d04e890e9cea93293c",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025668-male-active-22_2/1711025668-male-active-rgb.mp4",
+      "bytes": 76133084,
+      "compressed": 76143665,
+      "offset": 6020214748,
+      "crc32": 1640438262,
+      "file": "1711025668-male-active-rgb.mp4",
+      "sha256": "10eacd8216aa3f61b93077e1e263aa13122798785242bcffde4e1faa12cf577a",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686808403-male-relax-21_1/1686808403-session.json",
+      "bytes": 292,
+      "compressed": 196,
+      "offset": 6347108956,
+      "crc32": 1032579480,
+      "file": "1686808403-session.json",
+      "sha256": "5b5aabf79b7ea6b994c2d1128fbc0955a9fd2864ba7ab03a9490da90a360bb3c",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686808403-male-relax-21_1/1686808403-male-relax-hr.json",
+      "bytes": 3971,
+      "compressed": 277,
+      "offset": 6347109553,
+      "crc32": 2815898504,
+      "file": "1686808403-male-relax-hr.json",
+      "sha256": "370205e9746c82cbbd0ef1128b11837e6b5cff8bd0909b96bc307e66937e839e",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682069090-male-active-20_4/1682069090-male-active-hr.json",
+      "bytes": 3971,
+      "compressed": 281,
+      "offset": 6347110767,
+      "crc32": 3174141551,
+      "file": "1682069090-male-active-hr.json",
+      "sha256": "11055c07c94db1daa60b137901c8cb3e7d4706632d5dbaa6b0b52c0071bdee2b",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682069090-male-active-20_4/1682069090-session.json",
+      "bytes": 309,
+      "compressed": 196,
+      "offset": 6347111467,
+      "crc32": 2006585042,
+      "file": "1682069090-session.json",
+      "sha256": "847df5d22d20241590d3c03de846ec20234ef440636f931facde509163b5c975",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1686808403-male-relax-21_1/1686808403-male-relax-rgb.mp4",
+      "bytes": 95217402,
+      "compressed": 95238053,
+      "offset": 6096358832,
+      "crc32": 3167480500,
+      "file": "1686808403-male-relax-rgb.mp4",
+      "sha256": "f0dba387096d7fdc517c20d950a1c1f74d4b3c2756a4b86f93fde1ef34fcf5b2",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1682069090-male-active-20_4/1682069090-male-active-rgb.mp4",
+      "bytes": 136053809,
+      "compressed": 136087860,
+      "offset": 6347112068,
+      "crc32": 3330699948,
+      "file": "1682069090-male-active-rgb.mp4",
+      "sha256": "f0dfba434708674fb49e28fee21495382484d2adf8b5784101a1af80bfa9820f",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968656-male-relax-21_9/1699968656-male-relax-hr.json",
+      "bytes": 3972,
+      "compressed": 358,
+      "offset": 6850305824,
+      "crc32": 3167641335,
+      "file": "1699968656-male-relax-hr.json",
+      "sha256": "dcddf55e5d92f68811492008ad788a4979a8144914addb2a23cc765295cf16fb",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968656-male-relax-21_9/1699968656-session.json",
+      "bytes": 292,
+      "compressed": 195,
+      "offset": 6850306597,
+      "crc32": 1951221645,
+      "file": "1699968656-session.json",
+      "sha256": "c87627bcd0bfc912bc1d27f25d53088b47d6c36c1bef6ffad5d29e81af3a56db",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711027771-female-active-22_1/1711027771-female-active-hr.json",
+      "bytes": 3971,
+      "compressed": 362,
+      "offset": 6850307817,
+      "crc32": 3556331857,
+      "file": "1711027771-female-active-hr.json",
+      "sha256": "759696277578c101fd3ae7f5d9297652723f375e23b8e7543f5011af788fbf44",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711027771-female-active-22_1/1711027771-session.json",
+      "bytes": 297,
+      "compressed": 201,
+      "offset": 6850308647,
+      "crc32": 2794914540,
+      "file": "1711027771-session.json",
+      "sha256": "8ae2b26457d0e426ae104cfd9f9298cff429562c5a02e15a2543423a53e80fae",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1699968656-male-relax-21_9/1699968656-male-relax-rgb.mp4",
+      "bytes": 112759555,
+      "compressed": 112782096,
+      "offset": 6622359639,
+      "crc32": 461547955,
+      "file": "1699968656-male-relax-rgb.mp4",
+      "sha256": "49f007658c34bda2eb369c16ea968f37e38c4c7d6c4a690f6192602a37d8def0",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025128-male-active-22_1/1711025128-session.json",
+      "bytes": 295,
+      "compressed": 197,
+      "offset": 6974808730,
+      "crc32": 2115058094,
+      "file": "1711025128-session.json",
+      "sha256": "ec0879f694eca46887fc3816a0d0b4a8f57aed40ebdc53c9dbbc30cf650d3189",
+      "cached": true
+    },
+    {
+      "name": "aiva-dataset/1711025128-male-active-22_1/1711025128-male-active-rgb.mp4",
+      "bytes": 111479639,
+      "compressed": 111501226,
+      "offset": 6974809332,
+      "crc32": 3403243181,
+      "file": "1711025128-male-active-rgb.mp4",
+      "sha256": "ad70f1a7eb5aae8c841e179e35d5192bcfb7193e791a661d1d6b4a46fc660a2d",
+      "cached": false
+    },
+    {
+      "name": "aiva-dataset/1711025128-male-active-22_1/1711025128-male-active-hr.json",
+      "bytes": 3971,
+      "compressed": 386,
+      "offset": 7086310977,
+      "crc32": 2189466347,
+      "file": "1711025128-male-active-hr.json",
+      "sha256": "42e8926159b212836a8a4b765719d33e34d30a2716bc678311c63380f09bd84c",
+      "cached": false
+    },
+    {
+      "name": "aiva-dataset/1711027771-female-active-22_1/1711027771-female-active-rgb.mp4",
+      "bytes": 124474736,
+      "compressed": 124498870,
+      "offset": 6850309297,
+      "crc32": 3646109518,
+      "file": "1711027771-female-active-rgb.mp4",
+      "sha256": "7989f05ba8a227c98a413bd9ead1d94bf9e7c312dd044255965b3980b083d884",
+      "cached": false
+    }
+  ],
+  "errors": []
+}
