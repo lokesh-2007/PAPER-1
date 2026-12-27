@@ -93,7 +93,7 @@ python run.py refine-analysis
 python run.py live-pulse
 ```
 
-`reviewer-analysis` needs only checked-in derived results. `refine-analysis` also needs the acquired AIVA session metadata to reproduce descriptive proxy-cluster intervals; it writes regenerated figures/results. `live-pulse` is the **only** listed task that opens a webcam. Close its window or press Escape to stop it. It neither diagnoses a condition nor implements live fall detection. No task runs automatically on import.
+`reviewer-analysis` needs only checked-in derived results. `refine-analysis` also needs the acquired AIVA session metadata to reproduce descriptive proxy-cluster intervals; it writes regenerated figures/results. `live-pulse` is the **only** listed task that opens a webcam. Press **Q** in its window to stop it. It neither diagnoses a condition nor implements live fall detection. No task runs automatically on import.
 
 Re-running experiments or analyses can update artifacts and invalidate the release manifest. Preserve a clean checkout to compare with the published reference outputs. The full experiments are CPU-compatible; GPU execution is not required, and identical floating-point results across platforms are not guaranteed.
 
