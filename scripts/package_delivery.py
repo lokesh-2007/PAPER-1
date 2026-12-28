@@ -82,6 +82,9 @@ def package(base, word_dir, output, code_archive=None, code_commit=None):
     for name, data in additions.items():
         checks['files_sha256'][name] = hashlib.sha256(data).hexdigest()
     start = members['START_HERE.md'].decode('utf-8')
+    if code_commit:
+        start = re.sub(r'(?m)^Current revision: `[^`]+`',
+                       'Current revision: `' + code_commit + '`', start)
     start = re.sub(r'(?ms)^## Editable Word versions\s*\n.*?(?=^## |\Z)', '', start)
     members['START_HERE.md'] = (start.rstrip() + '\n\n' + SECTION).encode('utf-8')
     members['FINAL_DELIVERY_CHECKS.json'] = (json.dumps(checks, indent=2) + '\n').encode('utf-8')

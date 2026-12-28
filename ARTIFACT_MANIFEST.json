@@ -104,8 +104,8 @@
   "run.py": "ad0e886e43a33853804a99745e8706aa4949e9d025bc6c2bc7f433f9f2ea8cc7",
   "scripts/acquire_supporting.py": "826a30c4d3c42489c1164ebf0fbd770a1c8516e4ebfc7305ebe3c646b702eb2f",
   "scripts/check_release.py": "86a25c8eb563c137451c0c3f8ce620919f3b483f64a948331078d1f9320247b3",
-  "scripts/package_delivery.py": "2fde7d0a79a53fe36b09c91b9c6fcb9e0a2fc483c23de23faba747f1dec01da6",
+  "scripts/package_delivery.py": "e4d17e34c5fa42955c8a0f188ca65496239a70e1ed5a56f47d23105fff9b74d7",
   "scripts/refresh_manifest.py": "6258e0c6fec3543a8b2a37f657ad3d4e2adbe475ee560e5cb86c7e6928d6c732",
-  "scripts/test_package_delivery.py": "dbc03b40f7ecd9911d43e8db6639440e320c91f29bbd7cac5ab76c86a1ebdbad",
+  "scripts/test_package_delivery.py": "a0f8b66716f8f7edfb5a29ed6b8e5c2141eed617230487e08612ce3433bf9395",
   "scripts/verify_results.py": "e646b964c0cdd373b69b83c447c43e192ff718ebdc778c13a614607293261919"
 }

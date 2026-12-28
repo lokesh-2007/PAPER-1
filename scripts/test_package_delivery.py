@@ -27,7 +27,7 @@ class DeliveryTests(unittest.TestCase):
         self.word.mkdir()
         self.payload = archive_bytes({'code.py': b'print(1)\n'})
         self.base.write_bytes(archive_bytes({
-            'START_HERE.md': b'# Project\n',
+            'START_HERE.md': b'# Project\nCurrent revision: `old`\n',
             'FINAL_DELIVERY_CHECKS.json': json.dumps({'code_commit': 'old', 'files_sha256': {
                 'PAPER-1-code-release.zip': hashlib.sha256(self.payload).hexdigest()}}).encode(),
             'PAPER-1-code-release.zip': self.payload,
@@ -67,6 +67,7 @@ class DeliveryTests(unittest.TestCase):
         members = checked_members(self.base)
         checks = json.loads(members['FINAL_DELIVERY_CHECKS.json'])
         self.assertEqual(checks['code_commit'], 'new-commit')
+        self.assertIn(b'Current revision: `new-commit`', members['START_HERE.md'])
         self.assertIsNone(checks['github_checks'])
         self.assertEqual(checks['files_sha256']['PAPER-1-code-release.zip'],
                          hashlib.sha256(replacement.read_bytes()).hexdigest())
