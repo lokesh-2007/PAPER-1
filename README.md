@@ -126,3 +126,15 @@ See [the complete efficiency assessment](docs/EFFICIENCY_ASSESSMENT.md) and the 
 ## Event-endpoint sensitivity
 
 The [complete endpoint/onset diagnostic](docs/EVENT_ENDPOINT_SENSITIVITY.md) supplies all 480 settings, reproduces 96 original control cells and retains the timing-sensitive baseline counts. These are retrospective checks on the same recordings, not an independent validation cohort.
+
+## Complete delivery ZIP with editable Word files
+
+The complete manuscript bundle is maintained locally, separately from this public code repository. Use the reviewed Word files and an existing complete project ZIP:
+
+```bash
+python scripts/package_delivery.py --base path/to/PAPER-1-final-delivery.zip --word-dir path/to/word-editing --output path/to/PAPER-1-final-delivery-with-word.zip
+```
+
+The command includes both DOCX documents and their formatting/content checks. It verifies existing checksums, DOCX hashes and nested archives before replacing the output atomically. Repeated updates replace the Word folder and guide section without duplicating them. It does not upload manuscript contents or alter model results.
+
+To refresh the bundled code too, first create a code archive from the intended commit and supply it with `--code-archive path/to/PAPER-1-code-release.zip --code-commit COMMIT_SHA`. Previous GitHub CI success is cleared when the code revision changes; check the new revision separately. Run the packaging regression checks with `python -m unittest discover -s scripts -p test_package_delivery.py -v`.
