@@ -1,0 +1,160 @@
+{
+  "scope": "Local CPU component timings and cached offline replay; not end-to-end live monitoring, power, RAM, worst-case deadlines or clinical cost-effectiveness.",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "native_thread_limit": 2,
+    "native_libraries": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell",
+        "library_file": "libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "vcomp",
+        "version": null,
+        "library_file": "vcomp140.dll"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.29.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell",
+        "library_file": "libscipy_openblas-48c358d105077551cc9cc3ba79387ed5.dll"
+      }
+    ],
+    "scikit_learn": "1.7.2"
+  },
+  "fall_heads": [
+    {
+      "model": "logistic",
+      "training_windows": 380,
+      "timed_batch_size": 1,
+      "representative_input": "First held-out feature vector in saved fold 0; includes imputation/scaling if applicable",
+      "fit_once_seconds": 0.03352409999934025,
+      "calls": 60,
+      "median_ms": 0.6092,
+      "p95_ms": 0.7371549999999999,
+      "serialized_pipeline_bytes": 2926
+    },
+    {
+      "model": "random_forest",
+      "training_windows": 380,
+      "timed_batch_size": 1,
+      "representative_input": "First held-out feature vector in saved fold 0; includes imputation/scaling if applicable",
+      "fit_once_seconds": 0.5628077999863308,
+      "calls": 60,
+      "median_ms": 60.470600000000005,
+      "p95_ms": 71.07674,
+      "serialized_pipeline_bytes": 560764
+    },
+    {
+      "model": "mlp",
+      "training_windows": 380,
+      "timed_batch_size": 1,
+      "representative_input": "First held-out feature vector in saved fold 0; includes imputation/scaling if applicable",
+      "fit_once_seconds": 0.8554468000074849,
+      "calls": 60,
+      "median_ms": 0.62715,
+      "p95_ms": 0.9089549999999998,
+      "serialized_pipeline_bytes": 75912,
+      "learned_parameters": 1857
+    }
+  ],
+  "pulse_policy_reuse": [
+    {
+      "method": "GREEN",
+      "input_trace_sha256": "ef76785268328c66f18632a46f511e4132833c1d6391b57ef70955ec3ec912a7",
+      "comparison": "Three regional estimates and pooled estimate for a 20-second window; reused across 3 reporting policies",
+      "legacy_recompute": {
+        "calls": 12,
+        "median_ms": 9.208549999999999,
+        "p95_ms": 14.152029999999996
+      },
+      "reused_components": {
+        "calls": 12,
+        "median_ms": 3.0966,
+        "p95_ms": 3.9381249999999994
+      },
+      "median_speed_ratio": 2.973761544920235,
+      "core_calls_before": 12,
+      "core_calls_after": 4
+    },
+    {
+      "method": "POS",
+      "input_trace_sha256": "ef76785268328c66f18632a46f511e4132833c1d6391b57ef70955ec3ec912a7",
+      "comparison": "Three regional estimates and pooled estimate for a 20-second window; reused across 3 reporting policies",
+      "legacy_recompute": {
+        "calls": 12,
+        "median_ms": 270.70225000000005,
+        "p95_ms": 293.882875
+      },
+      "reused_components": {
+        "calls": 12,
+        "median_ms": 92.13329999999999,
+        "p95_ms": 96.12821
+      },
+      "median_speed_ratio": 2.9381586245146987,
+      "core_calls_before": 12,
+      "core_calls_after": 4
+    },
+    {
+      "method": "CHROM",
+      "input_trace_sha256": "ef76785268328c66f18632a46f511e4132833c1d6391b57ef70955ec3ec912a7",
+      "comparison": "Three regional estimates and pooled estimate for a 20-second window; reused across 3 reporting policies",
+      "legacy_recompute": {
+        "calls": 12,
+        "median_ms": 273.55314999999996,
+        "p95_ms": 298.13921500000004
+      },
+      "reused_components": {
+        "calls": 12,
+        "median_ms": 97.80590000000001,
+        "p95_ms": 110.50313499999999
+      },
+      "median_speed_ratio": 2.7968982443799395,
+      "core_calls_before": 12,
+      "core_calls_after": 4
+    }
+  ],
+  "complete_cached_replay": {
+    "seconds": 29.856039200007217,
+    "core_calls_after": 1764,
+    "core_calls_before": 5292,
+    "call_reduction_fraction": 0.6666666666666666,
+    "outputs": {
+      "window_estimates.csv": {
+        "rows": 1323,
+        "byte_identical": true,
+        "sha256": "3fa5995e80bfbfac3d91a271d15c379a36455b71a04cc71d6ac6f6cd9503be34"
+      },
+      "record_estimates.csv": {
+        "rows": 297,
+        "byte_identical": true,
+        "sha256": "a56350e76bcfe524ea47facc7c34c065a90b3fa25e725e28aaefce1ccae1935e"
+      }
+    }
+  },
+  "limits": [
+    "Fall-head timings exclude pose detection and feature construction",
+    "Pulse timings exclude video decoding and face landmarks",
+    "Pulse requires at least 15 seconds valid trace within a 20-second analysis window; processing time is not acquisition delay",
+    "Quality rejection occurs after extraction and does not imply extraction compute savings",
+    "Joint body/face execution, memory, energy, thermal behavior and sustained real-time operation were not benchmarked",
+    "Single machine and session; timing does not establish general superiority"
+  ]
+}

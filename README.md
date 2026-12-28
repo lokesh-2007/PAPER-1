@@ -116,3 +116,9 @@ See [research scope](docs/NOVELTY_REVIEW.md), [protocol](docs/UPGRADE_PROTOCOL.m
 ## Research transparency
 
 ChatGPT/Codex assisted implementation, analysis/document preparation and manuscript drafting. Authors must independently review the work and comply with the selected venue's AI-assistance policy. This repository makes no claim of a certified plagiarism score, clinical validation or journal acceptance.
+
+## Measured engineering efficiency update
+
+The offline AIVA comparison now computes each regional/pooled pulse signal once and reuses it across reporting policies. A full cached replay reproduces all 1,323 window rows and 297 recording summaries byte-for-byte while reducing pulse-core calls by 66.7%. The measured local POS comparison stage falls from 270.7 ms to 92.1 ms; these component timings exclude decoding, face/pose extraction and pulse-window acquisition. They do not establish whole-system real-time performance or clinical efficiency.
+
+See [the complete efficiency assessment](docs/EFFICIENCY_ASSESSMENT.md) and the [measurement JSON](outputs/webcam-research/results/efficiency/component_benchmarks.json). Reproduce after generating the original public-data caches with `python outputs/webcam-research/implementation/benchmark_efficiency.py`. This is a later engineering update; original scientific estimates and limitations are unchanged.

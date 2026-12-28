@@ -68,6 +68,21 @@ def reference(path):
     if len(values)<4:raise ValueError('Insufficient device BPM readings')
     return float(np.median(values)),len(values),float(np.ptp(values))
 
+def pulse_components(t,rgb,windows,method):
+    """Compute policy-independent signals once; reuse without changing estimates."""
+    computed=[]
+    for w in range(windows):
+        mask=(t>=w*20)&(t<(w+1)*20);results=[]
+        for roi in range(3):
+            good=mask&np.isfinite(rgb[:,roi]).all(1)
+            results.append(estimate_pulse(t[good],rgb[good,roi],method=method,concentration_threshold=0,
+                                          min_sampling_hz=7.5,max_gap_seconds=.5))
+        good=mask&np.isfinite(rgb).all(axis=(1,2))
+        pooled=estimate_pulse(t[good],rgb[good].mean(axis=1),method=method,concentration_threshold=0,
+                              min_sampling_hz=7.5,max_gap_seconds=.5)
+        computed.append((results,pooled))
+    return computed
+
 def evaluate(paths):
     window_rows=[];record_rows=[];exclusions=[]
     for path in paths:
@@ -79,20 +94,12 @@ def evaluate(paths):
             t=cached['time'];rgb=cached['rgb'];fps=float(cached['nominal_fps'])
         windows=int(np.floor((t[-1]+np.median(np.diff(t)))/20))
         for method in ['GREEN','POS','CHROM']:
+            computed=pulse_components(t,rgb,windows,method)
             for policy in ['unconditional','spectral_0.35','spatial_consensus_8bpm']:
                 estimates=[];accepted=0
                 for w in range(windows):
-                    mask=(t>=w*20)&(t<(w+1)*20)
-                    results=[]
-                    for roi in range(3):
-                        good=mask&np.isfinite(rgb[:,roi]).all(1)
-                        result=estimate_pulse(t[good],rgb[good,roi],method=method,concentration_threshold=0,
-                                              min_sampling_hz=7.5,max_gap_seconds=.5)
-                        results.append(result)
-                    # Pooled ROI is fixed; consensus does not select by reference error.
-                    good=mask&np.isfinite(rgb).all(axis=(1,2))
-                    pooled=estimate_pulse(t[good],rgb[good].mean(axis=1),method=method,concentration_threshold=0,
-                                          min_sampling_hz=7.5,max_gap_seconds=.5)
+                    # Eligibility changes do not require re-extracting the signal.
+                    results,pooled=computed[w]
                     value=pooled.bpm;reason=pooled.reason
                     if policy=='spectral_0.35' and pooled.spectral_concentration<.35:value=None;reason='weak_spectral_concentration'
                     if policy=='spatial_consensus_8bpm':
