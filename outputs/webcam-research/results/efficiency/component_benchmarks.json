@@ -140,12 +140,14 @@
       "window_estimates.csv": {
         "rows": 1323,
         "byte_identical": true,
-        "sha256": "3fa5995e80bfbfac3d91a271d15c379a36455b71a04cc71d6ac6f6cd9503be34"
+        "sha256": "3fa5995e80bfbfac3d91a271d15c379a36455b71a04cc71d6ac6f6cd9503be34",
+        "canonical_csv_bytes_identical": true
       },
       "record_estimates.csv": {
         "rows": 297,
         "byte_identical": true,
-        "sha256": "a56350e76bcfe524ea47facc7c34c065a90b3fa25e725e28aaefce1ccae1935e"
+        "sha256": "a56350e76bcfe524ea47facc7c34c065a90b3fa25e725e28aaefce1ccae1935e",
+        "canonical_csv_bytes_identical": true
       }
     }
   },
@@ -156,5 +158,6 @@
     "Quality rejection occurs after extraction and does not imply extraction compute savings",
     "Joint body/face execution, memory, energy, thermal behavior and sustained real-time operation were not benchmarked",
     "Single machine and session; timing does not establish general superiority"
-  ]
+  ],
+  "csv_verification_note": "Raw byte equality was true in the recorded local replay. The script also permits Git LF/CRLF normalization and reports raw and canonical equality separately."
 }

@@ -48,6 +48,26 @@ def main():
             close(r['actual_coverage'],c['actual_coverage']);close(r['expected_accepted_error'],c['expected_accepted_error'])
     review=json.loads((DATA/'reviewer/reviewer_checks.json').read_text())
     for r in review['pulse_error_decomposition']:close(r['apparent_full_to_filtered_change_bpm'],r['within_retained_change_bpm']+r['baseline_case_selection_contribution_bpm'])
+    endpoint_file=DATA/'reviewer/event_endpoint_sensitivity.json'
+    if endpoint_file.exists():
+        endpoint=json.loads(endpoint_file.read_text());grid=read(DATA/'reviewer/event_endpoint_sensitivity.csv')
+        require(len(grid)==480,'Endpoint grid incomplete')
+        seen=set();reproduced=0;gaps=[]
+        for r in grid:
+            key=(r['model'],r['condition'],r['endpoint'],float(r['onset_shift_s']),float(r['deadline_s']))
+            require(key not in seen,'Duplicate endpoint setting');seen.add(key)
+            gap=float(r['scattered_expected_hits'])-float(r['circular_expected_hits'])
+            close(gap,float(r['difference_scattered_minus_circular']));gaps.append(gap)
+            require(0<=float(r['scattered_expected_hits'])<=int(r['baseline_detectable_events'])<=30,'Invalid event count')
+            require(0<=float(r['circular_expected_hits'])<=int(r['baseline_detectable_events']),'Invalid circular count')
+            if r['endpoint']=='positive_output' and float(r['onset_shift_s'])==0:
+                for control,field in [('scattered','scattered_expected_hits'),('circular_block','circular_expected_hits')]:
+                    old=index[r['model'],r['condition'],.6,float(r['deadline_s']),control]
+                    close(float(r[field]),old['expected_hits']);close(float(r['actual_coverage']),old['actual_coverage']);reproduced+=1
+        s=endpoint['summary'];require(reproduced==96==s['original_control_cells_reproduced'],'Original endpoint controls not reproduced')
+        require(s['positive_differences']==sum(g>1e-12 for g in gaps),'Positive setting count mismatch')
+        require(s['negative_differences']==sum(g< -1e-12 for g in gaps),'Negative setting count mismatch')
+        require(s['zero_differences']==sum(abs(g)<=1e-12 for g in gaps),'Tied setting count mismatch')
     manifest=ROOT/'ARTIFACT_MANIFEST.json'
     if manifest.exists():
         for name,digest in json.loads(manifest.read_text()).items():

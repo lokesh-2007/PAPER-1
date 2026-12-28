@@ -122,3 +122,7 @@ ChatGPT/Codex assisted implementation, analysis/document preparation and manuscr
 The offline AIVA comparison now computes each regional/pooled pulse signal once and reuses it across reporting policies. A full cached replay reproduces all 1,323 window rows and 297 recording summaries byte-for-byte while reducing pulse-core calls by 66.7%. The measured local POS comparison stage falls from 270.7 ms to 92.1 ms; these component timings exclude decoding, face/pose extraction and pulse-window acquisition. They do not establish whole-system real-time performance or clinical efficiency.
 
 See [the complete efficiency assessment](docs/EFFICIENCY_ASSESSMENT.md) and the [measurement JSON](outputs/webcam-research/results/efficiency/component_benchmarks.json). Reproduce after generating the original public-data caches with `python outputs/webcam-research/implementation/benchmark_efficiency.py`. This is a later engineering update; original scientific estimates and limitations are unchanged.
+
+## Event-endpoint sensitivity
+
+The [complete endpoint/onset diagnostic](docs/EVENT_ENDPOINT_SENSITIVITY.md) supplies all 480 settings, reproduces 96 original control cells and retains the timing-sensitive baseline counts. These are retrospective checks on the same recordings, not an independent validation cohort.

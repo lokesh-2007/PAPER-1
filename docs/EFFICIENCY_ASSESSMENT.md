@@ -35,3 +35,5 @@ Pulse processing time must be distinguished from the 20-second analysis window a
 ## Reproduction
 
 Run `python outputs/webcam-research/implementation/benchmark_efficiency.py` in the research checkout after acquiring the published cohorts and generating the UR pose and AIVA RGB caches. The script writes only benchmark/check outputs and verifies the optimized AIVA CSVs against the original scientific outputs. The optimized `benchmark_aiva.py`, benchmark source and complete measurement JSON accompany the package. These are later engineering refinements, distinct from the original scientific-release commit.
+
+CSV portability note: the recorded local replay has raw-byte-identical outputs. For checkouts whose Git settings normalize LF/CRLF, the verification script also checks exact content after newline normalization and reports raw and canonical equality separately. This changes no pulse estimate or scientific metric.
